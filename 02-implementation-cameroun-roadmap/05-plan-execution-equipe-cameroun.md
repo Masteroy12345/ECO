@@ -12,7 +12,7 @@
 | **Nghomsi Feukouo Ravel** *(Cameroun — Chef d'équipe)* | **Lead Dev (Direction Technique), Produit & Partenariats locaux** | Architecture technique globale & revue de code, convention pilote (HYSACAM, Mairie, CUY), levée de financements (FEICOM, AFD, GIZ, concours), pilotage sprints |
 | **Meli William** *(Cameroun)* | **Développeur Backend, BDD & Intégrations Télécoms** | API production scalable, PostgreSQL/PostGIS, intégration passerelles **USSD/SMS** (MTN/Orange/Camtel) et paiements **MTN MoMo / Orange Money** |
 | **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~` — Cameroun)* | **Développeuse Frontend, Mobile, UI/UX & Graphic Design** | Back-office Web Opérateur/Mairie, interface Marketplace, App mobile légère (< 15 Mo, Flutter/React) et supports visuels « Villes Propres » |
-| **Judith Oceanne** *(Cameroun)* | **Produit, QA & Déploiement Terrain** | Tests terrain offline-first dans l'arrondissement pilote, formation des agents trieurs, suivi qualité des pesées et relation usagers |
+| **Judith Oceanne** *(Cameroun)* | **Produit, QA & Déploiement Terrain** | Tests terrain (3G/4G, alertes temps réel & USSD) dans l'arrondissement pilote, formation des agents trieurs, suivi qualité des pesées et relation usagers |
 | **Ngô Xuan Nam** *(Vietnam — Appui Stratégique)* | **Supply Chain, Analytics & Audit MRV** | Suivi mensuel des KPIs MRV (tonnages, km économisés, CO2 évité), optimisation logistique des flux matières, structuration du modèle de duplication Afrique → Asie → Monde |
 
 ---
@@ -21,7 +21,7 @@
 
 ### Sprint P1 — Durcissement Technique & Intégrations Cameroun *(Mars – Mai 2027)*
 - Transformation du prototype concours en **Version Pilote v1.0** :
-  - Mode **offline-first** complet (compression photo < 200 Ko, file de synchronisation).
+  - Optimisation **faible bande passante** (compression photo < 200 Ko, mécanisme de synchronisation résiliente ; connexion requise pour les alertes temps réel).
   - Connexion réelle aux API **MTN Mobile Money / Orange Money** (mode sandbox puis production).
   - Mise en place du code court / passerelle **USSD & SMS**.
   - Audit de conformité à la **loi camerounaise n° 2024/017** (consentement, minimisation, sécurité).

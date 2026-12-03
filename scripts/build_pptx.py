@@ -200,7 +200,7 @@ def main():
         "NIVEAU 1 — CŒUR PRIMAIRE : DÉCHETS MÉNAGERS",
         [
             "Conçu pour les pays où le tri domestique n'est pas encore acquis.",
-            "Signalement citoyen inclusif : App mobile offline-first + USSD/SMS.",
+            "Signalement citoyen inclusif : App mobile légère (3G/4G) + USSD/SMS.",
             "Tri assisté aux points de collecte avant passage des camions.",
         ],
         header_color=C_PRIMARY, bg_color=C_MINT,
@@ -220,7 +220,7 @@ def main():
         ["Critère différenciant", "Apps Civic-Tech classiques", "Marketplaces B2B classiques", "ÉCO-RESPONSABLE"],
         [
             ["Chaîne couverte", "Signalement seul", "Revente B2B seule", "Chaîne unifiée : Signalement → Tri → Collecte → Revente"],
-            ["Accessibilité", "Smartphone + 4G requis", "Web desktop B2B", "App < 15 Mo Offline-first + Web + USSD/SMS sans data"],
+            ["Accessibilité", "Smartphone + 4G requis", "Web desktop B2B", "App < 15 Mo sobre en data + Web + USSD/SMS sans internet"],
             ["Création du tri", "Suppose tri déjà acquis", "Flux industriels déjà triés", "Crée le tri sur le terrain via agents trieurs formels"],
             ["Modèle opérateur", "Coût pur pour la ville", "Commission B2B seule", "SaaS + Revente matières (opérateur-recycleur) + Marketplace"],
         ],

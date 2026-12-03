@@ -121,7 +121,7 @@ DOCS_SPEC = [
         "folder": ROOT / "02-implementation-cameroun-roadmap",
         "badge": "IMPLÉMENTATION CAMEROUN (PHASE 1) · CAHIER DES CHARGES TECHNIQUE & TERRAIN",
         "visual": ROOT / "assets" / "visuels" / "visuel_boucle_circulaire.jpg",
-        "visual_caption": "Boucle circulaire locale adaptée au contexte camerounais (Offline-first & USSD)",
+        "visual_caption": "Boucle circulaire locale adaptée au contexte camerounais (App légère 3G/4G & USSD/SMS)",
     },
     {
         "src": ROOT / "02-implementation-cameroun-roadmap" / "03-contributions-economie-emploi-villes-propres.md",

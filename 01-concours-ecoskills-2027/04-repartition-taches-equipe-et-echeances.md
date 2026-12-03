@@ -71,7 +71,7 @@
 | :--- | :--- | :--- |
 | Confirmer son créneau de disponibilité et son rôle technique prioritaire sur le groupe | Validation dans le groupe WhatsApp | **06 déc. 2026** |
 | Préparer les scénarios de test et jeux de données réalistes (quartiers Yaoundé, photos types, tarifs locaux) | Jeu de données & scénarios utilisateurs | **12 janv. 2027** |
-| Exécuter les tests QA complets de la **Démo MVP** (mobile, back-office, marketplace, mode hors-ligne) | Rapport de bugs + validation qualité | **25 janv. 2027** |
+| Exécuter les tests QA complets de la **Démo MVP** (mobile, back-office, marketplace, synchronisation & alertes temps réel) | Rapport de bugs + validation qualité | **25 janv. 2027** |
 | Participer au tournage des séquences terrain/démo + vérifier la checklist complète du portail Agorize | Rushs démo + checklist soumission validée à 100 % | **07 fév. 2027** |
 
 ---

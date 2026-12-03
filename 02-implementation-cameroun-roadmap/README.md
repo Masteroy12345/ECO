@@ -10,7 +10,7 @@
 | Fichier | Objet |
 | :--- | :--- |
 | [`01-roadmap-generale-cameroun-afrique-monde.md`](./01-roadmap-generale-cameroun-afrique-monde.md) | **Roadmap Générale en 3 phases** situant l'implémentation Cameroun (Phase 1 : Yaoundé → Douala → Villes secondaires) dans la trajectoire d'expansion Afrique (Phase 2) puis Monde (Phase 3) |
-| [`02-cahier-des-charges-implementation-cameroun.md`](./02-cahier-des-charges-implementation-cameroun.md) | Spécifications fonctionnelles et techniques complètes adaptées au Cameroun (offline-first, USSD/SMS, HYSACAM, tri aux points de collecte, modèle grossiste « Camtel », MTN MoMo / Orange Money, Loi n° 2024/017) |
+| [`02-cahier-des-charges-implementation-cameroun.md`](./02-cahier-des-charges-implementation-cameroun.md) | Spécifications fonctionnelles et techniques complètes adaptées au Cameroun (app légère 3G/4G avec synchronisation, USSD/SMS, HYSACAM, tri aux points de collecte, modèle grossiste « Camtel », MTN MoMo / Orange Money, Loi n° 2024/017) |
 | [`03-contributions-economie-emploi-villes-propres.md`](./03-contributions-economie-emploi-villes-propres.md) | Étude des contributions économiques, création d'emplois (collecteurs, trieurs, recycleurs), rentabilité opérateurs et appui aux initiatives « Villes Propres » des municipalités |
 | [`04-flux-operationnels-et-gouvernance-locale.md`](./04-flux-operationnels-et-gouvernance-locale.md) | Cartographie des flux matières terrain, coûts opérationnels (CAPEX/OPEX) et gouvernance locale (HYSACAM, CUY/CUD, communes, PME de recyclage, citoyens) |
 | [`05-plan-execution-equipe-cameroun.md`](./05-plan-execution-equipe-cameroun.md) | Plan d'exécution technique & sprints de l'équipe (Kernel Forge + 5 membres) pour passer du MVP au déploiement pilote à Yaoundé |

@@ -31,7 +31,7 @@ Le cahier des charges est rigoureusement calibré sur les réalités urbaines, o
 
 ### 2.1. Module Primaire (Cœur) : Collecte des Déchets Ménagers & Tri Assisté
 1. **Signalement citoyen inclusif :**
-   - **App Mobile Android/iOS (Offline-first) :** signalement avec photo compressée, géolocalisation GPS, choix de catégorie, mise en file d'attente hors connexion et synchronisation automatique dès retour du réseau 3G/4G.
+   - **App Mobile Android/iOS (légère & sobre en données) :** signalement avec photo compressée, géolocalisation GPS et choix de catégorie ; une connexion Internet (3G/4G/Wi-Fi) est requise pour l'envoi temps réel des alertes, avec un mécanisme de synchronisation automatique des données en cas de micro-coupure.
    - **Canal USSD (`*XXX#`) & SMS :** accessible sur tout téléphone basique (sans data) pour signaler un bac plein / dépôt sauvage et recevoir les jours de passage par quartier.
 2. **Dispositif de Tri aux Points de Collecte (Innovation opérationnelle — proposition William Meli) :**
    - Dans les quartiers où les ménages déposent encore leurs déchets en vrac, l'opérateur de collecte recrute et affecte des **agents trieurs** aux points de regroupement (bacs publics / zones de dépôt).
@@ -58,7 +58,7 @@ Le cahier des charges est rigoureusement calibré sur les réalités urbaines, o
 | **Consommation de données** | **< 2 Mo** par session usuelle (compression automatique des photos côté client avant envoi) |
 | **Compatibilité matérielle** | Android **7.0+** avec **2 Go de RAM** minimum |
 | **Temps de réponse** | **< 2 secondes** sur réseau **3G** |
-| **Résilience réseau** | Architecture **Offline-first** (base locale SQLite/IndexedDB + synchronisation différentielle) |
+| **Résilience réseau** | Système de **synchronisation résiliente** en cas de micro-coupure réseau (connexion Internet requise pour les alertes temps réel ; canal **USSD/SMS** en l'absence de data) |
 | **Inclusion sans smartphone** | Passerelle **USSD / SMS** (opérateurs MTN Cameroon, Orange Cameroun, Camtel) |
 | **Langues & Devise** | **Français / Anglais** natif · **FCFA (XAF)** (multi-devises prêt pour Phase 2/3) |
 | **Propriété des données** | Les données d'exploitation des tournées restent sous le contrôle souverain de l'opérateur partenaire ; données personnelles conformes à la **Loi n° 2024/017**. |
@@ -70,6 +70,6 @@ Le cahier des charges est rigoureusement calibré sur les réalités urbaines, o
 - **Direction Technique & Architecture Globale (Lead Dev : Nghomsi Feukouo Ravel) :** Coordination Git/CI, architecture full-stack, intégration des modules et sécurité globale.
 - **Backend & API (Meli William + Lead Dev Ravel) :** API REST sécurisée (Node.js/Express ou Python FastAPI), PostgreSQL + PostGIS (données géographiques des points de collecte et tournées), Redis (file d'attente SMS/notifications), stockage objet compressé pour les photos.
 - **Frontend Web Back-office & Marketplace (Oumou `Nadia~` + Lead Dev Ravel) :** React / Next.js avec cartographie légère OpenStreetMap/Leaflet, tableaux de bord opérateur et mairie (« Villes Propres »).
-- **Application Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith, supervisé par Lead Dev Ravel) :** Flutter (Android/iOS) ou PWA optimisée offline-first avec gestion locale du cache.
+- **Application Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith, supervisé par Lead Dev Ravel) :** Flutter (Android/iOS) ou PWA légère optimisée 3G/4G avec synchronisation fiable.
 - **Passerelle USSD / SMS :** Intégration via agrégateur local/africain (ex. Africa's Talking, Twilio ou API directe opérateurs camerounais) + webhook vers l'API Backend.
 - **Paiements :** API MTN MoMo, Orange Money Cameroun (et Stripe/SEPA activables en Phase 3).

@@ -10,7 +10,7 @@
 
 ## 1. Objet de la Proposition & Valeur Ajoutée pour HYSACAM
 
-**Éco-Responsable** est une plateforme numérique participative et modulaire (Application Mobile offline-first, Back-office Web de supervision, Passerelle **USSD/SMS** sans Internet et **Marketplace circulaire**) conçue pour **renforcer et rentabiliser les opérations de HYSACAM sans jamais s'y substituer**.
+**Éco-Responsable** est une plateforme numérique participative et modulaire (Application Mobile légère & sobre en données, Back-office Web de supervision, Passerelle **USSD/SMS** sans Internet et **Marketplace circulaire**) conçue pour **renforcer et rentabiliser les opérations de HYSACAM sans jamais s'y substituer**.
 
 ### Pourquoi ce projet est stratégique pour HYSACAM ?
 1. **Réduction directe des coûts d'exploitation (OPEX) :** L'optimisation des tournées guidée par les signalements citoyens et le remplissage des bacs vise **-25 % de kilomètres parcourus** à volume égal (économies majeures de carburant diesel et d'usure des bennes) et réduit le tonnage enfoui sur les décharges saturées (ex. **Nkolfoulou** à Yaoundé).
@@ -26,14 +26,14 @@
 ## 2. Périmètre Fonctionnel & Technique Livré à HYSACAM
 
 ### 2.1. Modules Logiciels (Livrables Clé en Main)
-- **Module 1 — App Mobile Citoyen (Android/iOS, < 15 Mo, Offline-first) :** Signalement géo-localisé avec photo compressée, consultation des jours/heures de passage des bennes, carte des points de dépôt et cumul d'éco-crédits.
+- **Module 1 — App Mobile Citoyen (Android/iOS, < 15 Mo, optimisée 3G/4G) :** Signalement géo-localisé avec photo compressée, consultation des jours/heures de passage des bennes, carte des points de dépôt et cumul d'éco-crédits.
 - **Module 2 — Passerelle USSD (`*XXX#`) & SMS :** Accès universel sur téléphones basiques (sans smartphone ni forfait Internet) pour signaler un bac plein ou un dépôt sauvage.
 - **Module 3 — App Mobile Agent Trieur & Agent de Collecte :** Pointage au point de collecte, saisie des poids triés par matière (PET, PEHD, métal, carton, verre), génération de bordereaux numériques, mise à jour en temps réel des tournées et remontée d'incidents terrain.
 - **Module 4 — Back-Office Web HYSACAM & Tableau de Bord Municipal :** Carte thermique temps réel des points noirs, qualification des signalements, planification et optimisation des tournées, suivi de flotte et des équipes, indicateurs de performance (tonnages triés, km économisés, CO2 évité).
 - **Module 5 — Marketplace Circulaire B2B/B2C & Paiements Locaux :** Revente traçable des lots triés/recyclés aux recycleurs et industriels avec paiement sécurisé **MTN Mobile Money, Orange Money, virement bancaire et facturation B2B** (+ module secondaire Réemploi BTP activable sur les grands chantiers de Yaoundé et Douala).
 
 ### 2.2. Exigences Techniques Adaptées au Cameroun
-- **Offline-first & Sobre :** < 15 Mo installés, < 2 Mo par session, Android 7.0+ (2 Go RAM minimum), temps de réponse < 2 s sur réseau 3G.
+- **Légère, Sobre & Synchronisée :** < 15 Mo installés, < 2 Mo par session, Android 7.0+ (2 Go RAM minimum), temps de réponse < 2 s sur réseau 3G ; connexion Internet requise pour l'envoi temps réel des alertes (avec synchronisation automatique en cas de micro-coupure et canal USSD/SMS pour les téléphones sans Internet).
 - **Bilinguisme & Devise :** Français / Anglais natif · FCFA (XAF).
 - **Sécurité & Conformité :** Chiffrement HTTPS/TLS, contrôle d'accès par rôle (RBAC), hébergement sécurisé et conformité **Loi n° 2024/017**.
 
@@ -49,9 +49,9 @@
 | **A1. Architecture, Chef de projet & Lead Dev** | Cadrage fonctionnel, architecture full-stack, sécurité, intégration continue, recettes & pilotage | 2 500 000 | 3 810 € |
 | **A2. Développement Backend, API & Base de données** | API REST, PostgreSQL/PostGIS, moteur d'optimisation tournées, back-office données & logs MRV | 2 500 000 | 3 810 € |
 | **A3. Développement Frontend Web & Design UI/UX** | Maquettes ergonomiques, portail superviseur HYSACAM, tableau de bord Mairie, interface Marketplace | 2 000 000 | 3 050 € |
-| **A4. Développement Application Mobile Offline-First** | App Citoyen + App Agent Trieur/Collecteur (Android/iOS, compression photo, mode hors-ligne) | 2 200 000 | 3 355 € |
+| **A4. Développement Application Mobile Légère** | App Citoyen + App Agent Trieur/Collecteur (Android/iOS, compression photo, alertes temps réel & synchronisation) | 2 200 000 | 3 355 € |
 | **A5. Intégrations Télécoms & Paiements Locaux** | Passerelle USSD/SMS (MTN/Orange/Camtel) + API MTN MoMo & Orange Money + Escrow B2B | 1 500 000 | 2 285 € |
-| **A6. Tests QA, Sécurité & Conformité Loi 2024/017** | Tests terrain 3G/hors-ligne, audit sécurité, documentation technique & manuels utilisateurs | 800 000 | 1 220 € |
+| **A6. Tests QA, Sécurité & Conformité Loi 2024/017** | Tests terrain 3G/4G & alertes temps réel, audit sécurité, documentation technique & manuels utilisateurs | 800 000 | 1 220 € |
 | **Sous-total Poste A (Travail & Création du système)** | | **11 500 000 FCFA** | **17 530 €** |
 
 ### 3.2. Poste B — Matériel Informatique, Équipements Terrain & Infrastructure (Pilote 10 Points de Collecte)
@@ -119,7 +119,7 @@ Dans une démarche transparente et rigoureuse vis-à-vis de la Direction Génér
 | Limite / Risque identifié | Impact potentiel | Mesure d'atténuation intégrée dans le projet |
 | :--- | :--- | :--- |
 | **1. Habitude du tri non ancrée chez les ménages** | Déchets déposés en vrac au démarrage | **Tri assisté par les agents trieurs aux points de collecte** avant le passage des camions, couplé aux campagnes progressives « Quartier Propre » et éco-crédits. |
-| **2. Connectivité Internet inégale (41,9 %) & téléphones basiques** | Exclusion d'une partie des citoyens | Architecture **Offline-first (< 15 Mo, Android 7+, 2 Go RAM)** + passerelle **USSD/SMS** fonctionnant sans smartphone ni forfait Internet. |
+| **2. Connectivité Internet inégale (41,9 %) & téléphones basiques** | Exclusion d'une partie des citoyens | Application mobile **légère et sobre en data (< 15 Mo, Android 7+, 2 Go RAM, connexion requise pour les alertes temps réel avec synchronisation en cas de micro-coupure)** + passerelle **USSD/SMS** fonctionnant sans smartphone ni forfait Internet. |
 | **3. Qualité & pureté variables des lots triés** | Décote à la revente sur la marketplace | Formation pratique des trieurs, pesée + photos obligatoires à chaque lot, système de notation acheteur et **paiement sécurisé (Escrow)** libéré à la validation physique. |
 | **4. Coût de démarrage des équipements & salaires trieurs** | Pression de trésorerie initiale (M1–M4) | Démarrage maîtrisé sur **1 seul arrondissement pilote (10 points)**, co-financement bailleurs/concours (AFD, GIZ, FEICOM, EcoSkills) et montée progressive de l'autofinancement par la vente des matières. |
 | **5. Conformité juridique & souveraineté des données** | Sensibilité des données d'exploitation flotte | Les données de tournées restent **propriété exclusive de HYSACAM** ; conception *Privacy-by-Design* conforme à la **Loi camerounaise n° 2024/017**. |

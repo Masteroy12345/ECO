@@ -7,7 +7,7 @@
 ## 1. Cycle Quotidien des Flux de Matières sur le Pilote (1 Arrondissement — Yaoundé)
 
 ### Étape 1 — Dépôt & Signalement *(Citoyens & Commerces)*
-- Les ménages et commerçants déposent leurs déchets aux points de collecte identifiés (bacs publics) ou signalent un dépôt sauvage / bac saturé via l'**App mobile offline-first** ou par **USSD/SMS**.
+- Les ménages et commerçants déposent leurs déchets aux points de collecte identifiés (bacs publics) ou signalent un dépôt sauvage / bac saturé via l'**App mobile légère (3G/4G)** ou par **USSD/SMS**.
 - Les ménages volontaires déjà sensibilisés déposent directement dans les bacs pré-triés (plastique / sec vs. humide).
 
 ### Étape 2 — Tri Assisté avant Collecte *(Agents Trieurs aux Points de Collecte)*
@@ -36,7 +36,7 @@
 ### 2.1. Investissement Initial Plateforme & Lancement (CAPEX Pilote)
 | Poste budgétaire | Estimation FCFA (XAF) | Estimation EUR (€) | Financement cible |
 | :--- | :---: | :---: | :--- |
-| Développement & durcissement plateforme (Web, Mobile, API, Offline) | 8 000 000 – 15 000 000 | 12 200 – 22 900 € | Prix concours, subventions, fonds propres/incubateur |
+| Développement & durcissement plateforme (Web, Mobile, API, Synchronisation & Alertes) | 8 000 000 – 15 000 000 | 12 200 – 22 900 € | Prix concours, subventions, fonds propres/incubateur |
 | Passerelles Paiement (MTN MoMo / Orange Money) & USSD/SMS | 1 000 000 – 2 000 000 | 1 500 – 3 050 € | Subventions / partenaires télécoms |
 | Hébergement Cloud, sécurité, monitoring & conformité Loi 2024/017 | 800 000 – 1 500 000 | 1 200 – 2 300 € | Abonnement SaaS pilote |
 | Déploiement terrain, formation agents, EPI pilotes & sensibilisation | 2 000 000 – 4 000 000 | 3 050 – 6 100 € | Co-financement commune / bailleurs (AFD, GIZ, FEICOM) |

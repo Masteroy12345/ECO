@@ -34,7 +34,7 @@ C'est le **cœur de notre exécution réelle**. Elle se déroule en deux paliers
 - **Périmètre :** 1 arrondissement urbain de Yaoundé (ex. Yaoundé III ou Yaoundé VI — zone universitaire/résidentielle dense), 5 à 10 points de collecte instrumentés.
 - **Partenaires cibles :** Opérateur de collecte principal (**HYSACAM**), Mairie d'arrondissement & **Communauté Urbaine de Yaoundé (CUY)**, 3 à 5 PME locales de recyclage (plastique PET/PEHD, métal, carton).
 - **Actions clés :**
-  - Déploiement de l'App mobile offline-first, du back-office opérateur/mairie et de la passerelle **USSD/SMS**.
+  - Déploiement de l'App mobile légère (avec synchronisation), du back-office opérateur/mairie et de la passerelle **USSD/SMS**.
   - Recrutement et formation des premiers **agents trieurs aux points de collecte** (tri avant passage des camions).
   - Mise en service de la **Marketplace locale** avec paiement **MTN MoMo / Orange Money**.
   - Test du **modèle opérateur-recycleur (type Camtel)** : valorisation directe de certains flux par l'opérateur de collecte et revente aux industriels locaux.
@@ -79,6 +79,6 @@ Grâce à son architecture **Global-First**, Éco-Responsable s'étend hors d'Af
 | Dimension | Phase 1 : Cameroun (2027–2028) | Phase 2 : Afrique (2029–2030) | Phase 3 : Monde (2030+) |
 | :--- | :--- | :--- | :--- |
 | **Module prioritaire** | Déchets ménagers + Tri points de collecte + Marketplace locale | Déchets ménagers + Modèle opérateur-recycleur + Marketplace B2B | Marketplace B2B + **Reverse Logistics BTP** + Reporting ESG/REP |
-| **Canaux d'accès** | App offline-first + **USSD/SMS** + Web | App offline-first + **USSD/SMS** + Web | App mobile + Web + API ERP chantiers/villes |
+| **Canaux d'accès** | App mobile légère + **USSD/SMS** + Web | App mobile légère + **USSD/SMS** + Web | App mobile + Web + API ERP chantiers/villes |
 | **Paiements** | MTN MoMo, Orange Money, Facturation B2B | Mobile Money panafricain (Wave, M-Pesa, etc.) + Virement | Stripe/CB, SEPA/SWIFT, Facturation B2B, Apple/Google Pay |
 | **Conformité** | Loi camerounaise n° 2024/017 | Lois nationales protection données (OHADA / UA Malabo) | RGPD (UE) & standards ESG internationaux |

@@ -26,7 +26,7 @@ Le deck actuel est court et explicite, mais les échanges d'équipe ont mis en �
 - **Direction Technique & Intégration (Lead Dev : Ravel, Chef d'équipe) :** Architecture full-stack, coordination Git, intégration API/Front/Mobile et déploiement de la démo live.
 - **Backend & BDD (William + Lead Dev Ravel) :** API REST (Node.js/Express ou FastAPI/Django + PostgreSQL/PostGIS ou SQLite/Supabase) hébergée sur un serveur accessible en ligne (Render / Railway / VPS).
 - **Frontend Web Back-office & Marketplace (Oumou `Nadia~` + Lead Dev Ravel) :** React / Next.js avec carte interactive (Leaflet / OpenStreetMap) + tableau de bord KPIs.
-- **Interface Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith) :** Flutter ou Progressive Web App (PWA) mobile-first démontrant le mode hors-ligne + un simulateur visuel de menu **USSD (`*123#`)**.
+- **Interface Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith) :** Flutter ou Progressive Web App (PWA) mobile-first légère et rapide (synchronisation & alertes temps réel) + un simulateur visuel de menu **USSD (`*123#`)**.
 
 ### Les 3 Parcours à démontrer (scénario bout-en-bout)
 1. **Parcours 1 — Citoyen & Agent Trieur (Mobile + USSD) :**
