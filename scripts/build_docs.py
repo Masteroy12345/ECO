@@ -147,9 +147,9 @@ DOCS_SPEC = [
     {
         "src": ROOT / "02-implementation-cameroun-roadmap" / "06-cahier-des-charges-partenariat-hysacam.md",
         "folder": ROOT / "02-implementation-cameroun-roadmap",
-        "badge": "DOSSIER PARTENARIAT HYSACAM · CAHIER DES CHARGES, BUDGET COMPLET & ROADMAP",
-        "visual": ROOT / "assets" / "visuels" / "visuel_modele_economique_budget.jpg",
-        "visual_caption": "Proposition de partenariat HYSACAM — Budget clé en main, retour sur investissement et trajectoire d'évolution",
+        "badge": "DOSSIER PARTENARIAT HYSACAM · CAHIER DES CHARGES, BUDGET SOURCÉ & VISION 3 ANS",
+        "visual": ROOT / "assets" / "visuels-ia" / "ia_hysacam_ville_propre_tri.jpg",
+        "visual_caption": "Vision terrain HYSACAM × Éco-Responsable : tri assisté aux points de collecte, emplois formels et Villes Propres",
     },
 ]
 
