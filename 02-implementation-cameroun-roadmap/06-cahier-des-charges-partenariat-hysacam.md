@@ -87,19 +87,57 @@
 
 ---
 
-## 4. Comment HYSACAM & Chaque Acteur Gagnent de l'Argent (Retour sur Investissement)
+## 4. Apport Majeur sur l'Emploi & Comment Chaque Acteur Gagne de l'Argent
 
-- **HYSACAM :** (1) Réduction des coûts carburant & maintenance grâce à -25 % de km de tournées ; (2) Baisse des coûts de mise en décharge (tonnage détourné de Nkolfoulou) ; (3) **Nouvelles recettes** via la vente de lots pré-triés aux recycleurs **ET** la valorisation/revente directe de matières recyclées (modèle *Camtel*), contribuant à financer durablement les salaires des agents trieurs.
-- **Agents Trieurs & Valorisation :** Salaire formel + prime au kg trié → **30 à 60 emplois directs** sur le pilote (jusqu'à **2 500 – 3 750 emplois** sur Yaoundé + Douala).
-- **Citoyens & Commerces :** Éco-crédits locaux + revente directe B2C via MTN MoMo / Orange Money.
-- **PME de Recyclage & Industriels :** Matières propres locales moins chères que les matières vierges importées.
-- **Municipalités (CUY / CUD) :** Baisse des curages d'urgence, allongement de la durée de vie des décharges et accès facilité aux financements verts grâce aux indicateurs MRV vérifiés.
+### 4.1. Apport Concret sur la Création et la Formalisation d'Emplois
+L'un des apports socio-économiques les plus forts d'Éco-Responsable pour HYSACAM et les autorités camerounaises est la **création directe d'emplois formels** autour de la chaîne du tri et de la valorisation :
+
+1. **Agents Trieurs aux points de collecte *(nouvelle filière directe)* :** Recrutés et encadrés par HYSACAM (ou en co-portage avec les communes), équipés d'EPI et rémunérés par un **salaire fixe + prime au kilogramme trié** traçable dans l'application.
+2. **Agents de Traitement & Recyclage *(emplois industriels locaux)* :** Recrutés par HYSACAM dans le cadre de sa propre unité de valorisation (modèle *Camtel*) et par les PME de recyclage partenaires (lavage, broyage, compactage, granulation).
+3. **Collecteurs, Chauffeurs & Superviseurs de Zone :** Travail terrain facilité (tournées optimisées, moins de manutention anarchique, outils numériques de suivi).
+4. **Emplois Numériques & Support *(écosystème local)* :** Techniciens plateforme, analystes données/MRV, animateurs « Villes Propres » et commerciaux B2B.
+
+| Palier de déploiement avec HYSACAM | Agents trieurs (points de collecte) | Agents de valorisation / recyclage | Acteurs indirects & collecteurs connectés | Total emplois impactés |
+| :--- | :---: | :---: | :---: | :---: |
+| **Pilote 1A — 1 arrondissement Yaoundé** *(10 points)* | 20 – 30 | 10 – 20 | 150 – 200 | **180 – 250** |
+| **Palier 1B — Yaoundé complet** *(7 arrondissements)* | 140 – 210 | 60 – 100 | 800 – 1 200 | **1 000 – 1 500+** |
+| **Palier 1B — Yaoundé + Douala** | 350 – 500 | 150 – 250 | 2 000 – 3 000 | **2 500 – 3 750+** |
+
+### 4.2. Comment HYSACAM & Chaque Acteur Gagnent de l'Argent (Retour sur Investissement)
+- **HYSACAM :** (1) Réduction des coûts carburant & maintenance grâce à **-25 % de km de tournées** ; (2) Baisse des coûts de mise en décharge (tonnage détourné de Nkolfoulou) ; (3) **Nouvelles recettes** via la vente de lots pré-triés aux recycleurs **ET** la valorisation/revente directe de matières recyclées (modèle *Camtel*), contribuant à financer durablement les salaires des agents trieurs.
+- **Agents Trieurs & Valorisation :** Revenu mensuel formel stable + prime de performance au volume trié (sortie du secteur informel).
+- **Citoyens & Commerces :** Éco-crédits locaux + revente directe B2C de matières triées via **MTN MoMo / Orange Money**.
+- **PME de Recyclage & Industriels :** Approvisionnement fiable en matières propres locales moins chères que les matières vierges importées.
+- **Municipalités (CUY / CUD / Communes) :** Baisse des dépenses d'urgence (curage des caniveaux bouchés par les plastiques), allongement de la durée de vie des décharges et accès facilité aux financements verts internationaux grâce aux indicateurs MRV vérifiés.
 
 ---
 
-## 5. Évolution du Projet & Roadmap Complète (2026 – 2031+)
+## 5. Limites Assumées, Risques Identifiés & Mesures d'Atténuation
 
-Le partenariat avec HYSACAM constitue le **socle de preuve terrain (Phase 1)** d'un projet à vocation nationale, panafricaine puis internationale :
+Dans une démarche transparente et rigoureuse vis-à-vis de la Direction Générale de HYSACAM, les limites actuelles du système et leurs réponses opérationnelles sont clairement identifiées :
+
+| Limite / Risque identifié | Impact potentiel | Mesure d'atténuation intégrée dans le projet |
+| :--- | :--- | :--- |
+| **1. Habitude du tri non ancrée chez les ménages** | Déchets déposés en vrac au démarrage | **Tri assisté par les agents trieurs aux points de collecte** avant le passage des camions, couplé aux campagnes progressives « Quartier Propre » et éco-crédits. |
+| **2. Connectivité Internet inégale (41,9 %) & téléphones basiques** | Exclusion d'une partie des citoyens | Architecture **Offline-first (< 15 Mo, Android 7+, 2 Go RAM)** + passerelle **USSD/SMS** fonctionnant sans smartphone ni forfait Internet. |
+| **3. Qualité & pureté variables des lots triés** | Décote à la revente sur la marketplace | Formation pratique des trieurs, pesée + photos obligatoires à chaque lot, système de notation acheteur et **paiement sécurisé (Escrow)** libéré à la validation physique. |
+| **4. Coût de démarrage des équipements & salaires trieurs** | Pression de trésorerie initiale (M1–M4) | Démarrage maîtrisé sur **1 seul arrondissement pilote (10 points)**, co-financement bailleurs/concours (AFD, GIZ, FEICOM, EcoSkills) et montée progressive de l'autofinancement par la vente des matières. |
+| **5. Conformité juridique & souveraineté des données** | Sensibilité des données d'exploitation flotte | Les données de tournées restent **propriété exclusive de HYSACAM** ; conception *Privacy-by-Design* conforme à la **Loi camerounaise n° 2024/017**. |
+| **6. État actuel du projet (stade prototype / pilote)** | Aucun chiffre terrain acquis avant M0 | Tous les objectifs (-30 % dépôts, -25 % km, 50 t/an) sont présentés comme **cibles mesurables sur 12 mois** avec protocole **MRV** auditable dès le jour 1. |
+
+---
+
+## 6. Vision pour le Futur, Évolution du Projet & Roadmap Complète (2026 – 2031+)
+
+### 6.1. Vision Technologique & Stratégique pour le Futur
+Au-delà du socle pilote, Éco-Responsable est conçu pour évoluer vers une **infrastructure urbaine circulaire intelligente de nouvelle génération** :
+1. **Intelligence Artificielle & Optimisation Prédictive (Horizon 2028+) :** Prédiction des pics de remplissage des points de collecte (saisons des pluies, marchés, fêtes) et calcul automatique des itinéraires optimaux des bennes.
+2. **Capteurs IoT basse consommation (Optionnel) :** Déploiement progressif de capteurs de niveau de remplissage sur les bacs stratégiques des zones à très forte densité (Yaoundé, Douala).
+3. **Monétisation des Crédits Carbone & Financements Climat :** Grâce à la traçabilité MRV auditable (tonnes détournées + carburant économisé), ouverture à la certification carbone pour générer des **revenus climatiques additionnels** au profit de HYSACAM et des communes.
+4. **Synergie Internationale (EcoSkills Challenge 2027 — Eiffage) :** La soumission de la version complète au concours international d'Eiffage positionne le pilote camerounais comme **vitrine de référence** pour l'extension en Afrique et l'interopérabilité avec les standards internationaux (BTP / Reverse Logistics / ESG).
+
+### 6.2. Roadmap Complète d'Évolution (2026 – 2031+)
+Le partenariat avec HYSACAM constitue le **socle de preuve terrain (Phase 1)** d'une trajectoire ambitieuse et maîtrisée :
 
 | Phase | Période | Périmètre & Jalons d'évolution |
 | :--- | :--- | :--- |
@@ -111,7 +149,7 @@ Le partenariat avec HYSACAM constitue le **socle de preuve terrain (Phase 1)** d
 
 ---
 
-## 6. Prochaine Étape Proposée à HYSACAM
+## 7. Prochaine Étape Proposée à HYSACAM
 
 Nous proposons une **rencontre de présentation technique (45 minutes)** incluant une démonstration interactive du prototype **Éco-Responsable** afin de :
 1. Choisir conjointement l'**arrondissement pilote de Yaoundé** et les 5 à 10 points de collecte de référence.
