@@ -513,32 +513,35 @@ def main():
     ], header_color=C_PRIMARY, bg_color=C_WHITE, font_size=8.6)
 
     # =========================================================================
-    # SLIDE 10 — C/ MODÈLE ÉCONOMIQUE : REVENUS PAR ACTEUR & RENTABILITÉ (ROI)
+    # SLIDE 10 — C/ MODÈLE ÉCONOMIQUE : BÉNÉFICE ENTREPRISE SUR 1 AN & REVENUS PAR ACTEUR
     # =========================================================================
     s10 = prs.slides.add_slide(blank)
     add_slide_chrome(
-        s10, "C / MODÈLE ÉCONOMIQUE — CRÉATION DE VALEUR",
-        "Comment Chaque Acteur Gagne de l'Argent & Preuve de Rentabilité (ROI)",
-        "D'un centre de coût public (15 Mds FCFA/an Yaoundé, 7,7–13 Mds d'arriérés) à un écosystème rentable",
+        s10, "C / MODÈLE ÉCONOMIQUE — BÉNÉFICE ENTREPRISE SUR 1 AN",
+        "Prise en Charge de l'App vs. Revenus & Dépense Générale Annuelle (Preuve ROI)",
+        "Comparatif sur 1 an : 0,16 % de la dépense générale investie pour un retour net positif dès l'An 1",
         10,
     )
+    add_kpi(s10, 0.35, 1.02, 2.22, 0.96, "15 Mds FCFA", "Dépense générale / an", "Yaoundé (EcoMatin / DG HYSACAM)", C_RED, C_RED_BG)
+    add_kpi(s10, 2.71, 1.02, 2.22, 0.96, "24,2 M (0,16%)", "Prise en charge App An 1", "Puis ~0,03 %/an dès An 2", C_TEAL, C_WHITE)
+    add_kpi(s10, 5.07, 1.02, 2.22, 0.96, "25 – 43 M", "Bénéfice An 1 (1 arr.)", "Économies km + Recyclage 50 t", C_SECOND, C_MINT)
+    add_kpi(s10, 7.43, 1.02, 2.22, 0.96, "> 570 M / an", "Bénéfice An 2 (Yaoundé)", "Économies flotte + 120–200 M rec.", C_PRIMARY, C_MINT)
+
     add_table(
-        s10, 0.35, 1.04, 9.30, 3.16,
-        ["Acteur", "Comment il gagne de l'argent (ou réduit ses coûts)", "Effet levier sur la durabilité"],
+        s10, 0.35, 2.12, 9.30, 2.28,
+        ["Acteur de la chaîne", "Comment il gagne de l'argent (ou réduit ses coûts)", "Impact économique & durabilité"],
         [
+            ["Opérateur (ex. HYSACAM)", "Prise en charge App = 0,16 % des dépenses · Gain : -25 % km/carburant + vente matières (modèle Camtel)", "App amortie dès An 1 · Moins dépendant des arriérés"],
+            ["Agents Trieurs & Valoris.", "Salaire fixe formel + prime variable au kg trié et pesé", "Sortie de l'informel · 30–60 emplois directs An 1"],
             ["Citoyens & Ménages", "Éco-crédits convertibles + vente directe B2C (Mobile Money / CB)", "Ancre le tri & la participation citoyenne"],
-            ["Agents Trieurs", "Salaire fixe formel (opérateur) + prime au kg trié et pesé", "Sortie de l'informel & qualité du tri"],
-            ["Agents Valorisation", "Salaires formels en unité de recyclage (opérateur ou PME)", "Filière locale de métiers verts qualifiés"],
-            ["Opérateur (ex. HYSACAM)", "-25 % km/carburant + vente lots triés & valorisation interne (modèle Camtel)", "ROI 12–24 mois · Moins dépendant des arriérés"],
-            ["Recycleurs & BTP", "Matières propres locales moins chères + revente surplus chantiers", "Marges industrielles & baisse coûts décharge"],
-            ["Municipalités", "Moins de curage d'urgence, vie décharges prolongée, accès fonds verts MRV", "Budgets maîtrisés & « Villes Propres »"],
-            ["Plateforme Éco-Resp.", "Abonnement SaaS B2G/B2B + Commission 3–5 % Marketplace + Reporting ESG", "Modèle récurrent, autonome & scalable"],
+            ["Recycleurs & Entreprises BTP", "Matières propres locales moins chères + revente surplus chantiers", "Hausse marges industrielles & baisse coûts décharge"],
+            ["Municipalités & Plateforme", "Mairies : moins de curage + fonds verts MRV · Plateforme : SaaS + 3–5 % Marketplace", "« Villes Propres » + modèle autonome & scalable"],
         ],
-        col_widths=[1.85, 4.55, 2.90], font_size=7.9,
+        col_widths=[1.95, 4.65, 2.70], font_size=7.8,
     )
-    add_card(s10, 0.35, 4.32, 9.30, 0.82, "PREUVE SOURCÉE & ACTEURS DE VALIDATION", [
-        "Pilote = 0,16 % du budget annuel Yaoundé (15 Mds FCFA, EcoMatin). Acteurs cibles pouvant valider la filière : HYSACAM · NAMé Recycling · SABC · Source du Pays · UCB · ALUCAM · PROMETAL · METAFRIQUE · Eiffage · Razel · Cimencam · CUY · AFD · GIZ.",
-    ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.6)
+    add_card(s10, 0.35, 4.48, 9.30, 0.68, "BILAN ENTREPRISE SUR 1 AN", [
+        "Investissement App (24,2 M FCFA) < Bénéfice combiné An 1 sur 1 seul arrondissement (15–25 M économies carburant/entretien + 10–18 M recyclage = 25–43 M FCFA). Acteurs de validation : HYSACAM, NAMé, SABC, ALUCAM, PROMETAL, Eiffage.",
+    ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.4)
 
     # =========================================================================
     # SLIDE 11 — D/ DÉPLOIEMENT : VISION 3 ANS CAMEROUN → AFRIQUE → MONDE

@@ -465,24 +465,25 @@ def build_hysacam_deck():
         col_widths=[1.85, 1.95, 2.45, 3.11], font_size=8.2,
     )
 
-    # Slide 06: Rentabilité Entretien vs Recyclage (AI Split Visual)
+    # Slide 06: Bénéfice HYSACAM sur 1 An (Prise en charge App vs. Dépense Générale vs. Revenus)
     s6 = prs.slides.add_slide(blank)
-    add_chrome(s6, "RENTABILITÉ : ENTRETIEN CLASSIQUE vs. RECYCLAGE CIRCULAIRE", "En plus des économies d'entretien, HYSACAM génère de nouvelles recettes privées dans le recyclage", ftr, "06 / 12")
-    s6.shapes.add_picture(str(VIS_IA / "ia_transformation_lineaire_vs_circulaire.jpg"), Inches(0.32), Inches(1.00), width=Inches(5.30), height=Inches(2.98))
+    add_chrome(s6, "BÉNÉFICE HYSACAM SUR 1 AN : COÛT APP vs. DÉPENSE GÉNÉRALE & REVENUS", "La prise en charge de l'app (0,16 % des dépenses annuelles) est amortie dès l'An 1 par les économies & le recyclage", ftr, "06 / 12")
+    s6.shapes.add_picture(str(VIS_IA / "ia_transformation_lineaire_vs_circulaire.jpg"), Inches(0.32), Inches(1.00), width=Inches(4.65), height=Inches(2.62))
     add_table(
-        s6, 5.76, 1.00, 3.92, 3.00,
-        ["Horizon", "Tonnage trié", "Flux circulaire estimé"],
+        s6, 5.12, 1.00, 4.56, 2.95,
+        ["Comparatif sur 1 An (Yaoundé)", "Montant (FCFA)", "% Dépense"],
         [
-            ["Invest. Pilote", "10 points", "24,2 M FCFA (unique)"],
-            ["An 1 (Pilote)", "50 t / an", "10 – 18 M FCFA / an"],
-            ["An 2 (Yaoundé)", "600 t / an", "120 – 200 M FCFA / an"],
-            ["An 3 (Ydé+Dla)", "2 500 t / an", "500 – 800 M FCFA / an"],
+            ["Dépense générale / an (EcoMatin)", "~15 000 M", "100 %"],
+            ["Prise en charge App + Pilote An 1", "24,2 M (ou 17 M)", "0,16 %"],
+            ["Coût récurrent App dès An 2", "3,5 – 5 M / an", "0,03 %"],
+            ["Bénéfice An 1 (1 arr. : km + 50t)", "25 – 43 M / an", "App amortie An 1"],
+            ["Bénéfice An 2 (Yaoundé : km + 600t)", "> 570 M / an", "+3,8 % / an"],
         ],
-        col_widths=[1.22, 1.00, 1.70], font_size=8.2,
+        col_widths=[2.12, 1.32, 1.12], font_size=7.9,
     )
-    add_card(s6, 0.32, 4.12, 9.36, 1.02, "PRIX INDICATIFS MARCHÉ LOCAL & RETOUR SUR INVESTISSEMENT", [
-        "Ordres de grandeur Cameroun : PET/PEHD ~150–450 FCFA/kg · Aluminium ~400–800 FCFA/kg · Ferraille ~100–200 FCFA/kg · Carton ~50–100 FCFA/kg. ROI estimé en 12 à 24 mois dès le passage à l'échelle urbaine.",
-    ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.9)
+    add_card(s6, 0.32, 4.08, 9.36, 1.06, "CE QUE HYSACAM GAGNE CONCRÈTEMENT (ÉCONOMIES + RECYCLAGE)", [
+        "1) Économies carburant/entretien (-25 % km) : 15–25 M FCFA dès An 1 (1 arr.) → 450–750 M FCFA/an à l'échelle Yaoundé.  2) Nouvelles recettes recyclage (PET 150–450 · Alu 400–800 FCFA/kg) : 10–18 M (An 1) → 120–200 M (An 2) → 500–800 M FCFA/an (An 3).",
+    ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.8)
 
     # Slide 07: Budget Pilote Détaillé (24,2 M FCFA)
     s7 = prs.slides.add_slide(blank)

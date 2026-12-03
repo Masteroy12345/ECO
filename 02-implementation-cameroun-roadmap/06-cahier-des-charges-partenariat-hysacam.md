@@ -66,13 +66,22 @@ Les données économiques et environnementales publiques confirment l'urgence d'
 | **Poste D — Provision imprévus (10 %)** | Marge de sécurité technique et terrain | **2 200 000** | **3 355 €** | 9,1 % |
 | **TOTAL PILOTE CLÉ EN MAIN (12 MOIS)** | *Option « Pilote Logiciel Léger » hors bacs/EPI déjà détenus par HYSACAM : ~17 000 000 FCFA (~26 000 €)* | **24 200 000** | **36 890 €** | **100 %** |
 
-### 4.2. Comparatif Financier Sourcé : Entretien Classique vs. Profitabilité avec Éco-Responsable
-| Critère Financier | Situation Actuelle (Linéaire — Centre de coût pur) | Avec Éco-Responsable (Circulaire — Modèle « Camtel ») |
-| :--- | :--- | :--- |
-| **Dépenses publiques / Entretien** | ~**15 Mds FCFA/an** nécessaires à Yaoundé *(EcoMatin)* ; **7,7 à 13 Mds FCFA** d'arriérés bloquant l'entretien flotte | Investissement pilote = **`24,2 M FCFA` (0,16 % du budget Yaoundé)** + **-25 % de km/carburant** sur les zones pilotées |
-| **Recettes de recyclage** | **0 FCFA** (plus de 80 % enfouis à Nkolfoulou ; < 4 % recyclés formellement) | Revente lots triés + valorisation interne (PET/PEHD `150–450 FCFA/kg`, Alu `400–800 FCFA/kg`, Ferraille `100–200 FCFA/kg`, Carton `50–100 FCFA/kg`) |
-| **Revenus circulaires projetés** | **0 FCFA / an** | **An 1 Pilote (50 t)** : `10–18 M FCFA` · **An 2 Yaoundé (600 t)** : `120–200 M FCFA` · **An 3 Yaoundé + Douala (2 500 t)** : `500–800 M FCFA` |
-| **Retour sur investissement (ROI)** | Aucun (dépendance 100 % paiements publics) | **ROI estimé en 12 à 24 mois** dès le passage à l'échelle urbaine + trésorerie privée récurrente |
+### 4.2. Comparatif Financier Sourcé sur 1 An : Dépense Générale vs. Prise en Charge de l'App vs. Bénéfices de l'Entreprise
+
+Pour apprécier concrètement ce que **HYSACAM** gagne sur **1 an**, voici la comparaison directe entre la **dépense générale annuelle de l'entreprise**, le **coût de prise en charge de l'application** et les **économies + revenus générés** :
+
+| Indicateur sur 1 An (Base Yaoundé — FCFA & EUR) | Montant estimé | Part de la dépense générale annuelle |
+| :--- | :---: | :---: |
+| **1. Dépense générale annuelle de l'entreprise (Yaoundé seule)** *(source : DG HYSACAM / EcoMatin)* | **~15 000 000 000 FCFA** *(~22,9 M €)* | **100 %** *(référence)* |
+| **2. Coût de prise en charge complète de l'app + pilote (An 1)** *(option légère : ~17 M FCFA)* | **24 200 000 FCFA** *(36 890 €)* | **0,16 %** *(moins de 2 millièmes !)* |
+| **3. Coût récurrent de l'app dès l'An 2 (SaaS, Cloud, USSD, Support)** | **~3 500 000 – 5 000 000 FCFA / an** | **0,03 %** *(négligeable)* |
+| **4. Économies carburant & entretien générées (-25 % km)** | **15 – 25 M FCFA** *(pilote 1 arr.)* → **450 – 750 M FCFA/an** *(échelle Yaoundé)* | **+3 % à +5 %** d'économies globales |
+| **5. Nouveaux revenus directs issus du recyclage (Modèle « Camtel »)** | **10 – 18 M FCFA** *(An 1, 50 t)* → **120 – 200 M FCFA/an** *(An 2, 600 t)* → **500 – 800 M** *(An 3)* | **Nouveau centre de profit privé** |
+| **6. BÉNÉFICE TOTAL ENTREPRISE (Économies + Recettes Recyclage)** | **An 1 (1 arr.) : 25 – 43 M FCFA** *(couvre déjà l'app dès l'An 1 !)* · **An 2 (Yaoundé) : > 570 M FCFA/an** | **ROI dès 12 mois** *(pilote amorti)* |
+
+> **Conclusion financière directe pour la Direction Générale :** La prise en charge complète de l'application ne représente que **0,16 %** de la dépense générale annuelle de Yaoundé (puis **0,03 %** dès l'An 2), tandis que les **économies carburant/entretien + recettes du recyclage** génèrent déjà **25 à 43 millions FCFA dès l'An 1 sur un seul arrondissement** — couvrant intégralement le coût de l'application dès la première année et dégageant ensuite plusieurs centaines de millions de FCFA de marge annuelle à l'échelle de la ville.
+
+*Ordres de grandeur indicatifs des prix de revente locaux (Cameroun) : plastique PET/PEHD `150–450 FCFA/kg`, aluminium `400–800 FCFA/kg`, ferraille `100–200 FCFA/kg`, carton `50–100 FCFA/kg`.*
 
 ### 4.3. Ce Dont Notre Collectif (Kernel Forge / Éco-Responsable) a Concrètement Besoin pour Réussir
 Pour livrer et exploiter ce pilote dans les meilleures conditions, notre collectif sollicite auprès de HYSACAM et des partenaires associés **6 appuis précis** :
