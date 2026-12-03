@@ -47,6 +47,18 @@ Aujourd'hui, la gestion des déchets au Cameroun est presque exclusivement un **
 | **Municipalités (CUY, CUD, Communes)** | Baisse des coûts d'urgence (curage des caniveaux bouchés par les plastiques, enlèvement de décharges sauvages), allongement de la durée de vie de **Nkolfoulou**, et **accès aux financements verts** (AFD, GIZ, FEICOM, Banque Mondiale) via les données MRV. | Réallocation du budget communal vers des infrastructures durables et valorisation des programmes « Villes Propres ». |
 | **Plateforme Éco-Responsable** | Abonnement **SaaS B2G/B2B** + **Commission 3 à 5 %** sur les transactions Marketplace + Reporting ESG + campagnes parrainées. | Viabilité financière autonome de la startup locale (Kernel Forge) et capacité d'expansion Afrique → Monde. |
 
+### 2.1. Pourquoi le Système est Plus Profitable que le Modèle d'Entretien Classique (Opérateurs de Collecte)
+Dans le fonctionnement actuel, l'argent investi par les sociétés de gestion des déchets (carburant, entretien des camions, salaires de collecte, enfouissement) est **100 % consommé sans retour financier direct**. Avec **Éco-Responsable** :
+- **Double gain sur l'entretien :** l'optimisation des tournées (-25 % de km) réduit directement les factures de carburant et de maintenance mécanique.
+- **Gains additionnels dans le recyclage :** la revente des matières triées et/ou transformées (ordres de grandeur locaux indicatifs : PET/PEHD `150–450 FCFA/kg`, aluminium `400–800 FCFA/kg`, ferraille `100–200 FCFA/kg`, carton `50–100 FCFA/kg`) génère **`~10 à 18 M FCFA/an`** dès le pilote d'un arrondissement (50 t/an) et **`~100 à 250 M FCFA/an`** à l'échelle d'une métropole comme Yaoundé (500–1 000 t/an triées), permettant d'amortir l'investissement initial (`17 à 24,2 M FCFA`) en **12 à 24 mois** tout en finançant les nouveaux emplois.
+
+### 2.2. Acteurs Industriels & Institutionnels Pouvant Valider la Demande au Cameroun
+*Partenaires, acheteurs industriels et validateurs de référence présents sur le marché camerounais (cités comme cibles de validation et débouchés réels, hors contrats signés) :*
+- **Plastique & Boissons (PET / PEHD) :** *NAMé Recycling*, *SABC (Brasseries du Cameroun)*, *Source du Pays*, *UCB*, *Plasticam*.
+- **Métaux & Sidérurgie :** *ALUCAM / SOCATRAL*, *PROMETAL*, *METAFRIQUE*.
+- **BTP & Co-processing (Module secondaire) :** *Eiffage* (concours EcoSkills 2027), *Razel Cameroun*, *Sogea-Satom*, *Cimencam*, *Dangote Cement Cameroon*.
+- **Institutions & Bailleurs :** *HYSACAM*, *CUY*, *CUD*, *MINEPDED*, *FEICOM*, *AFD*, *GIZ*, *PNUD*, *Banque Mondiale*.
+
 ---
 
 ## 3. Appui Direct aux Initiatives « Villes Propres » des Municipalités

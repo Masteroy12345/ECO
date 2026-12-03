@@ -80,7 +80,11 @@ flowchart LR
 | **7. Municipalités & Collectivités** | Réduction des dépenses d'urgence (curage de caniveaux obstrués, résorption de dépôts sauvages), allongement de la durée de vie des décharges (ex. Nkolfoulou) et **accès facilité aux financements verts internationaux** (AFD, GIZ, Banque Mondiale, UE) grâce aux données MRV auditées. | Budgets municipaux mieux maîtrisés et visibilité politique sur les résultats « Villes Propres ». |
 | **8. Plateforme Éco-Responsable** | Abonnements **SaaS B2G/B2B** + **Commission 3 à 5 %** sur les ventes marketplace conclues + **Reporting ESG/REP** + parrainage de campagnes « Ville Propre ». | Modèle économique autonome, récurrent et réplicable de ville en ville. |
 
-### 4.2. Valorisation de la Création de Nouveaux Emplois & « Villes Propres »
+### 4.2. Rentabilité Opérateur (Entretien vs. Recyclage) & Entreprises de Validation
+- **Pourquoi c'est plus profitable que l'entretien seul :** Aujourd'hui, les opérateurs investissent uniquement dans l'entretien de flotte, le carburant et l'enfouissement (centre de coût pur). Avec Éco-Responsable, ils économisent jusqu'à **-25 % de km/carburant** **et** génèrent des **revenus récurrents via le recyclage** (`~10 à 18 M FCFA/an` sur un pilote de 50 t/an ; `~100 à 250 M FCFA/an` à l'échelle d'une ville de 500–1 000 t/an triées), amortissant l'investissement pilote en **12 à 24 mois** dès le déploiement urbain.
+- **Acteurs industriels & institutionnels pouvant valider la filière (pilote Cameroun & écosystème BTP) :** *HYSACAM* (collecte), *NAMé Recycling*, *SABC*, *Source du Pays*, *UCB*, *Plasticam* (plastique PET/PEHD), *ALUCAM/SOCATRAL*, *PROMETAL*, *METAFRIQUE* (métaux), *Eiffage*, *Razel*, *Sogea-Satom*, *Cimencam* (BTP & Reverse Logistics), ainsi que *CUY/CUD*, *FEICOM*, *AFD* et *GIZ* (validation MRV & financement vert).
+
+### 4.3. Valorisation de la Création de Nouveaux Emplois & « Villes Propres »
 
 1. **Création d'emplois formels à fort impact social :**
    - **Agents trieurs aux points de collecte :** recrutement local de jeunes et travailleurs informels formalisés pour trier avant le passage des bennes.

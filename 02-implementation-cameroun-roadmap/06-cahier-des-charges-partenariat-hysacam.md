@@ -103,8 +103,29 @@ L'un des apports socio-économiques les plus forts d'Éco-Responsable pour HYSAC
 | **Palier 1B — Yaoundé complet** *(7 arrondissements)* | 140 – 210 | 60 – 100 | 800 – 1 200 | **1 000 – 1 500+** |
 | **Palier 1B — Yaoundé + Douala** | 350 – 500 | 150 – 250 | 2 000 – 3 000 | **2 500 – 3 750+** |
 
-### 4.2. Comment HYSACAM & Chaque Acteur Gagnent de l'Argent (Retour sur Investissement)
-- **HYSACAM :** (1) Réduction des coûts carburant & maintenance grâce à **-25 % de km de tournées** ; (2) Baisse des coûts de mise en décharge (tonnage détourné de Nkolfoulou) ; (3) **Nouvelles recettes** via la vente de lots pré-triés aux recycleurs **ET** la valorisation/revente directe de matières recyclées (modèle *Camtel*), contribuant à financer durablement les salaires des agents trieurs.
+### 4.2. Comparatif Financier : Coût d'Entretien Classique vs. Profitabilité avec Éco-Responsable
+
+Aujourd'hui, une entreprise de gestion des déchets comme **HYSACAM** supporte chaque mois de lourdes dépenses récurrentes d'**entretien et d'exploitation** (carburant diesel des bennes, maintenance mécanique, tournées fixes non optimisées, frais de mise en décharge à Nkolfoulou) **sans aucune recette directe issue de la revente des matières** : c'est un **centre de coût pur**.
+
+Avec **Éco-Responsable**, l'investissement initial (`24,2 M FCFA` clé en main, ou `~17 M FCFA` en option légère) transforme cette équation grâce à **deux leviers financiers cumulés** :
+
+| Poste financier (Opérateur de collecte) | Modèle classique actuel (Linéaire) | Avec Éco-Responsable (Circulaire — Modèle « Camtel ») | Gain net pour l'opérateur |
+| :--- | :--- | :--- | :--- |
+| **Carburant & Entretien flotte** | 100 % de dépenses fixes sur tournées aveugles | **-25 % de km à volume égal** grâce aux signalements qualifiés & optimisation de tournées | **Économie OPEX directe** chaque mois |
+| **Enfouissement / Décharge (ex. Nkolfoulou)** | > 80 % des tonnages enfouis (coût pur + saturation) | Réduction progressive des volumes grâce au **tri avant passage du camion** | Baisse des rotations décharge & coûts d'enfouissement |
+| **Recettes de vente de matières recyclées** | **0 FCFA** (les matières de valeur sont enfouies ou captées hors circuit) | Vente de lots propres aux recycleurs **ET** valorisation directe (PET/PEHD : ~`150–450 FCFA/kg`, Aluminium : ~`400–800 FCFA/kg`, Ferraille : ~`100–200 FCFA/kg`, Carton : ~`50–100 FCFA/kg` — *ordres de grandeur indicatifs marché local*) | **Nouveau centre de profit** qui aide à financer l'entretien et les salaires des trieurs |
+| **Exemple de potentiel de revenus (projection prudente)** | 0 FCFA / an | **Pilote 1 arrondissement (50 t/an)** : `~10 à 18 M FCFA/an` de valeur matière mobilisée.<br>**Échelle Yaoundé (500–1 000 t/an triées)** : `~100 à 250 M FCFA/an` de chiffre d'affaires circulaire potentiel | **Retour sur investissement (ROI)** atteignable en **12 à 24 mois** dès le passage à l'échelle urbaine |
+
+### 4.3. Entreprises & Institutions Pouvant Valider le Marché et le Modèle au Cameroun
+*Note de transparence : les organisations ci-dessous sont citées en tant qu'**acheteurs industriels, acteurs du recyclage ou partenaires institutionnels de référence présents au Cameroun** susceptibles de valider la demande, la qualité des matières et le pilote (aucun contrat commercial signé n'est revendiqué à ce stade).*
+
+- **Filière Plastique & Boissons (PET / PEHD) :** **NAMé Recycling** (acteur pionnier du recyclage plastique au Cameroun), **SABC (Les Brasseries du Cameroun)**, **Source du Pays**, **UCB (Union Camerounaise de Brasseries)**, **Plasticam** et unités locales de plasturgie/granulation.
+- **Filière Métaux & Ferraille (Aluminium / Acier) :** **ALUCAM / SOCATRAL** (filière aluminium), **PROMETAL** et **METAFRIQUE** (sidérurgie et valorisation de la ferraille à Douala).
+- **Filière Carton & Emballages :** unités locales de cartonnerie et de recyclage papier/emballage à Douala et Yaoundé.
+- **Filière BTP & Co-processing (Module secondaire / Reverse Logistics) :** **Eiffage** (via le concours EcoSkills Challenge 2027), **Razel Cameroun**, **Sogea-Satom**, **Cimencam** et **Dangote Cement Cameroon**.
+- **Validation Institutionnelle & Co-financement Vert :** **HYSACAM**, **CUY** (Communauté Urbaine de Yaoundé), **CUD** (Douala), **MINEPDED**, **FEICOM**, **AFD**, **GIZ**, **PNUD** et **Banque Mondiale**.
+
+### 4.4. Comment Chaque Autre Acteur Gagne de l'Argent
 - **Agents Trieurs & Valorisation :** Revenu mensuel formel stable + prime de performance au volume trié (sortie du secteur informel).
 - **Citoyens & Commerces :** Éco-crédits locaux + revente directe B2C de matières triées via **MTN MoMo / Orange Money**.
 - **PME de Recyclage & Industriels :** Approvisionnement fiable en matières propres locales moins chères que les matières vierges importées.
