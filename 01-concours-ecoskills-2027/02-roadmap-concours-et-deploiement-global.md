@@ -11,10 +11,10 @@
 ### Phase C1 — Cadrage, Consolidation & Affinement du Dossier *(3 – 20 décembre 2026)*
 - **03–06 déc. 2026 :** Validation collective des documents de cadrage (cahier des charges, supply chain/MRV, impact emploi, répartition des tâches) et confirmation définitive des stacks des 5 membres.
 - **07–14 déc. 2026 :** Intégration du framework Supply Chain / Reverse Logistics / KPIs (Ngô Nam) et du volet Emploi / Tri aux points de collecte / Modèle opérateur-recycleur (William & Ravel).
-- **15–20 déc. 2026 :** Refonte et affinement du **Deck officiel Eiffage** (Nadia~ & Ravel) : UVP clarifiée, flux de matières schématisé, pilote Cameroun crédibilisé, pertinence BTP/Eiffage soulignée.
+- **15–20 déc. 2026 :** Refonte et affinement du **Deck officiel Eiffage** (Oumou `Nadia~` & Ravel) : UVP clarifiée, flux de matières schématisé, modèle financier par acteur & emploi, pilote Cameroun crédibilisé, pertinence BTP/Eiffage soulignée.
 
 ### Phase C2 — Construction du Prototype Démonstrateur (MVP Démo) *(21 décembre 2026 – 25 janvier 2027)*
-- **21 déc. – 05 janv. 2027 :** Développement du socle technique MVP (Backend API + Base de données par William & Ravel ; Maquettes UI/UX & Frontend Web/Mobile par Nadia~ & Oumou).
+- **21 déc. – 05 janv. 2027 :** Développement du socle technique MVP (Backend API + Base de données par William & Ravel ; Maquettes UI/UX & Frontend Web/Mobile par Oumou `Nadia~` ; Scénarios de tests & données terrain par Judith).
 - **06–18 janv. 2027 :** Intégration des 3 écrans clés de la démo :
   1. Signalement citoyen + statut de tri au point de collecte.
   2. Back-office opérateur/commune (carte, tournée, volume trié, indicateurs « Ville Propre »).

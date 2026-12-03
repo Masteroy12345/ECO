@@ -44,7 +44,7 @@ Dossier dédié à la mise en œuvre opérationnelle réelle du projet, **en com
 | **Nghomsi Feukouo Ravel** *(Chef d'équipe / « The codex »)* | Cameroun — UY1 / Kernel Forge | Project Management, Architecture produit & Programmation |
 | **Ngô Xuan Nam** | Vietnam — HCMUT (École de commerce) | Supply Chain Management, Reverse Logistics, Sustainability & Business Analytics |
 | **Meli William** *(ICT4D)* | Cameroun — UY1 / Kernel Forge | Backend, Bases de données, Mobile, Réseaux & Génie logiciel |
-| **Judith Oceanne / Nadia~** *(à harmoniser sur fiche Agorize)* | Cameroun — Faculté d'informatique | Frontend, Graphic Design, UI/UX, Produit & Terrain |
-| **Oumou Tourab Aliyatou Rachid** | Cameroun — UY1 (École d'ingénieur) | Software Development (Flutter, React, Java, JS, HTML/CSS) *(confirmation stack WhatsApp en cours)* |
+| **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~`)* | Cameroun — UY1 (École d'ingénieur) | Frontend, Graphic Design, UI/UX & Software Development (Flutter, React, Java, JS, HTML/CSS) |
+| **Judith Oceanne** | Cameroun — Faculté d'informatique | Informatique, Produit, QA & Terrain *(confirmation stack WhatsApp en cours)* |
 
 > **Archive d'origine :** Le fichier [`Archive.zip`](./Archive.zip) contient l'ensemble des visuels, présentations PowerPoint/PDF et dossiers institutionnels initiaux (dont le dossier HYSACAM).

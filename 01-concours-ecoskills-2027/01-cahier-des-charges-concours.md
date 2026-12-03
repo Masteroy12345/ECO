@@ -7,7 +7,7 @@
 
 ## 1. Positionnement & Périmètre du Projet (Synthèse Équipe)
 
-Suite aux échanges entre **William Meli**, **Ngô Xuan Nam**, **Nadia~** et **Ravel**, le périmètre d'Éco-Responsable est structuré en **architecture à deux niveaux** afin d'être à la fois **ancré dans le besoin vital quotidien** et **hautement pertinent pour le jury Eiffage** :
+Suite aux échanges entre **William Meli**, **Ngô Xuan Nam**, **Oumou Tourab Aliyatou Rachid (`Nadia~`)** et **Ravel**, le périmètre d'Éco-Responsable est structuré en **architecture à deux niveaux** afin d'être à la fois **ancré dans le besoin vital quotidien** et **hautement pertinent pour le jury Eiffage** :
 
 ### Niveau 1 — Cœur Primaire : Gestion des Déchets Ménagers & Recyclage Inclusif
 - **Objectif principal :** Permettre aux villes — en particulier dans les pays où le tri sélectif n'est pas encore ancré dans les habitudes quotidiennes — de passer d'une gestion linéaire (dépôts sauvages / décharge à ciel ouvert) à une **boucle circulaire structurée**.

@@ -32,19 +32,20 @@ Dans les pays où le tri domestique n'est pas encore ancré, Éco-Responsable tr
 
 ---
 
-## 2. Impact Économique : Transformer un Coût en Chaîne de Valeur Rentable
+## 2. Comment Chaque Acteur Gagne de l'Argent : Transformer un Coût en Chaîne de Valeur Rentable
 
-Aujourd'hui, la gestion des déchets au Cameroun est presque exclusivement un **centre de coût** pour l'État et les communes (collecte → transport → enfouissement). Éco-Responsable inverse cette logique :
+Aujourd'hui, la gestion des déchets au Cameroun est presque exclusivement un **centre de coût** pour l'État et les communes (collecte → transport → enfouissement). Éco-Responsable inverse cette logique en créant un **modèle gagnant-gagnant où chaque acteur y trouve un intérêt financier direct** :
 
-1. **Nouvelles recettes pour les opérateurs de collecte (Modèle « Camtel ») :**
-   - Au lieu d'enfouir des tonnes de plastique, métaux et carton qui ont une valeur marchande réelle, la société de collecte capte une part de cette valeur soit en **revendant des lots triés propres** aux recycleurs, soit en **transformant et revendant elle-même** certaines matières premières secondaires sur le marché national/régional.
-   - Les revenus générés contribuent à **autofinancer une partie des salaires des trieurs** et à amortir les coûts de carburant/maintenance.
-2. **Réduction des coûts opérationnels (OPEX) des entreprises de collecte :**
-   - L'optimisation des tournées guidées par les signalements citoyens et le remplissage des points de collecte vise **-25 % de kilomètres parcourus** à volume égal → économies directes de carburant diesel et d'usure des bennes.
-   - Le tri en amont réduit le tonnage transporté vers la décharge saturée (ex. Nkolfoulou).
-3. **Croissance des PME locales de recyclage & substitution aux importations :**
-   - Les recycleurs locaux disposent enfin d'un flux régulier, pré-trié et traçable via la marketplace.
-   - Les industries camerounaises (plasturgie, métallurgie, emballage, BTP) accèdent à des matières premières recyclées locales moins coûteuses que les matières vierges importées.
+| Acteur au Cameroun | Comment il gagne de l'argent (ou réduit ses coûts) | Impact sur la création d'emplois & l'économie locale |
+| :--- | :--- | :--- |
+| **Citoyens & Ménages** | Cumul d'**éco-crédits** (bons partenaires, récompenses quartiers propres) et **vente directe B2C** de matières triées sur la marketplace payée en **MTN MoMo / Orange Money**. | Complément de revenu pour les foyers et ancrage progressif de la culture du tri. |
+| **Agents Trieurs (Points de collecte)** | **Salaire fixe formel** versé par l'opérateur de collecte + **prime au kilogramme trié** traçable sur l'app. | Création immédiate d'emplois formels pour les jeunes et formalisation des récupérateurs informels. |
+| **Agents de Valorisation / Recyclage** | **Salaires formels** dans les unités de traitement (lavage, broyage, compactage) de l'opérateur ou des PME partenaires. | Création d'une filière de métiers verts qualifiés au Cameroun. |
+| **Sociétés de Collecte (ex. HYSACAM — Modèle « Camtel »)** | **1) Économies directes :** -25 % de km de tournées (baisse carburant/maintenance) et baisse du tonnage enfoui.<br>**2) Nouvelles recettes :** vente de lots propres aux recycleurs **ET** transformation/revente directe de matières recyclées sur le marché (comme Camtel avec MTN/Orange). | Nouvelles marges permettant de **financer durablement le recrutement** des trieurs et des équipes de valorisation. |
+| **PME de Recyclage & Industriels Locaux** | Approvisionnement fiable en matières déjà triées (coûts de tri réduits) et accès à des matières premières locales **moins chères que les matières vierges importées**. | Hausse de la compétitivité industrielle locale et recrutement de personnel de production. |
+| **Entreprises BTP (Yaoundé / Douala)** | **Revente de surplus de chantier** (bois, palettes, ferraille) au lieu de payer leur évacuation + achat de matériaux réemployés moins chers. | Économies directes sur les chantiers et développement de la logistique inverse locale. |
+| **Municipalités (CUY, CUD, Communes)** | Baisse des coûts d'urgence (curage des caniveaux bouchés par les plastiques, enlèvement de décharges sauvages), allongement de la durée de vie de **Nkolfoulou**, et **accès aux financements verts** (AFD, GIZ, FEICOM, Banque Mondiale) via les données MRV. | Réallocation du budget communal vers des infrastructures durables et valorisation des programmes « Villes Propres ». |
+| **Plateforme Éco-Responsable** | Abonnement **SaaS B2G/B2B** + **Commission 3 à 5 %** sur les transactions Marketplace + Reporting ESG + campagnes parrainées. | Viabilité financière autonome de la startup locale (Kernel Forge) et capacité d'expansion Afrique → Monde. |
 
 ---
 

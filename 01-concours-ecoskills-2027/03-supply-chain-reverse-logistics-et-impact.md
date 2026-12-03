@@ -63,20 +63,32 @@ flowchart LR
 
 ---
 
-## 4. Contributions sur l'Économie, l'Emploi et les « Villes Propres »
+## 4. Comment Chaque Acteur Gagne de l'Argent & Création de Nouveaux Emplois
 
-*Volet renforcé suite aux propositions de Ravel et William Meli (3 décembre 2026) :*
+*Volet central renforcé suite aux échanges de Ravel et William Meli : une économie circulaire ne dure que si **chaque acteur de la chaîne y trouve un intérêt financier concret**.*
+
+### 4.1. Mécanisme de Création de Valeur Financière par Acteur
+
+| Acteur | Comment il gagne de l'argent (ou économise) | Effet levier sur le système |
+| :--- | :--- | :--- |
+| **1. Citoyens & Ménages** | Cumul d'**éco-crédits** convertibles (bons locaux, réductions partenaires) pour les signalements/tri, et **vente directe B2C** de lots triés (plastique, métal, carton) sur la marketplace avec paiement instantané (Mobile Money / CB). | Incite financièrement à adopter le tri à la source et à signaler les dépôts sauvages. |
+| **2. Agents Trieurs (Points de collecte)** | **Salaire fixe formel** versé par l'opérateur de collecte + **prime variable au kilogramme trié et validé** dans l'application. | Sortie du secteur informel, revenu mensuel stable et valorisation directe de la qualité du tri. |
+| **3. Agents de Traitement & Recyclage** | **Emplois salariés** dans les unités de lavage/broyage/compactage (soit au sein de l'opérateur de collecte, soit chez les recycleurs tiers). | Montée en compétence industrielle locale (métiers verts qualifiés). |
+| **4. Sociétés de Collecte (ex. HYSACAM — Modèle « Camtel »)** | **Double gain :** (a) **Économies OPEX** (-25 % de km carburant/maintenance et baisse des tonnages enfouis) ; (b) **Nouveaux revenus** en revendant les lots triés aux recycleurs **ET** en traitant/revendant elles-mêmes certaines matières recyclées sur le marché. | Transforme un poste de coût pur en **centre de profit circulaire** qui aide à financer les salaires des trieurs. |
+| **5. Recycleurs & Industriels Locaux** | Accès à un flux régulier de matières **déjà triées et propres** → baisse drastique des coûts de tri interne et **substitution aux matières vierges importées** plus coûteuses. | Hausse des marges industrielles et capacité à augmenter la production locale. |
+| **6. Entreprises BTP & Chantiers (Module Eiffage)** | **Revente des surplus de chantier** (bois, palettes, aciers, équipements) au lieu de payer la mise en benne/décharge + **achat à prix réduit** de matériaux réemployables + valorisation ESG/REP. | Réduction nette du budget déchets chantier et différenciation sur les appels d'offres durables. |
+| **7. Municipalités & Collectivités** | Réduction des dépenses d'urgence (curage de caniveaux obstrués, résorption de dépôts sauvages), allongement de la durée de vie des décharges (ex. Nkolfoulou) et **accès facilité aux financements verts internationaux** (AFD, GIZ, Banque Mondiale, UE) grâce aux données MRV auditées. | Budgets municipaux mieux maîtrisés et visibilité politique sur les résultats « Villes Propres ». |
+| **8. Plateforme Éco-Responsable** | Abonnements **SaaS B2G/B2B** + **Commission 3 à 5 %** sur les ventes marketplace conclues + **Reporting ESG/REP** + parrainage de campagnes « Ville Propre ». | Modèle économique autonome, récurrent et réplicable de ville en ville. |
+
+### 4.2. Valorisation de la Création de Nouveaux Emplois & « Villes Propres »
 
 1. **Création d'emplois formels à fort impact social :**
    - **Agents trieurs aux points de collecte :** recrutement local de jeunes et travailleurs informels formalisés pour trier avant le passage des bennes.
-   - **Agents de traitement & valorisation :** équipes recrutées par les sociétés de collecte et les PME de recyclage pour le lavage, broyage, compactage et conditionnement des matières.
+   - **Agents de traitement & valorisation :** équipes recrutées par les sociétés de collecte (modèle opérateur-recycleur) et les PME de recyclage pour le lavage, broyage, compactage et conditionnement des matières.
    - **Emplois logistiques & numériques :** chauffeurs/collecteurs optimisés, superviseurs de zone, techniciens plateforme.
    - *Estimation pilote (1 arrondissement) :* **30 à 60 emplois directs** (trieurs, agents de valorisation, superviseurs) et **150 à 200 acteurs indirects** formalisés dès l'année 1.
-2. **Dynamisation de l'économie circulaire locale :**
-   - Transformation d'un poste de coût municipal (enfouissement pur) en **chaîne de valeur rentable** (revente de plastique PET/PEHD, aluminium, ferraille, carton, verre).
-   - Facilitation du travail des entreprises de collecte grâce à une meilleure visibilité des volumes et à la réduction des collectes inutiles.
-3. **Contribution aux initiatives « Villes Propres » :**
-   - Éradication progressive des points noirs (dépôts sauvages), diminution des risques d'inondation (caniveaux moins obstrués par les plastiques) et amélioration du cadre de vie municipal.
+2. **Contribution directe aux initiatives « Villes Propres » :**
+   - Éradication progressive des points noirs (dépôts sauvages), diminution des risques d'inondation (caniveaux moins obstrués par les plastiques) et amélioration durable du cadre de vie municipal.
 
 ---
 

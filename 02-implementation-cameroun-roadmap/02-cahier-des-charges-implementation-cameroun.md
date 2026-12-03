@@ -68,7 +68,7 @@ Le cahier des charges est rigoureusement calibré sur les réalités urbaines, o
 ## 4. Architecture Logicielle Cible (Stack Équipe)
 
 - **Backend & API (Lead : Meli William + Ravel) :** API REST sécurisée (Node.js/Express ou Python FastAPI), PostgreSQL + PostGIS (données géographiques des points de collecte et tournées), Redis (file d'attente SMS/notifications), stockage objet compressé pour les photos.
-- **Frontend Web Back-office & Marketplace (Lead : Nadia~ + Ravel) :** React / Next.js avec cartographie légère OpenStreetMap/Leaflet, tableaux de bord opérateur et mairie (« Villes Propres »).
-- **Application Mobile Citoyen & Agent Trieur (Lead : Oumou + William) :** Flutter (Android/iOS) ou PWA optimisée offline-first avec gestion locale du cache.
+- **Frontend Web Back-office & Marketplace (Lead : Oumou `Nadia~` + Ravel) :** React / Next.js avec cartographie légère OpenStreetMap/Leaflet, tableaux de bord opérateur et mairie (« Villes Propres »).
+- **Application Mobile Citoyen & Agent Trieur (Lead : Oumou `Nadia~` + William + QA Judith) :** Flutter (Android/iOS) ou PWA optimisée offline-first avec gestion locale du cache.
 - **Passerelle USSD / SMS :** Intégration via agrégateur local/africain (ex. Africa's Talking, Twilio ou API directe opérateurs camerounais) + webhook vers l'API Backend.
 - **Paiements :** API MTN MoMo, Orange Money Cameroun (et Stripe/SEPA activables en Phase 3).

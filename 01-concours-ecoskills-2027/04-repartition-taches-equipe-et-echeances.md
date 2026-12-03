@@ -1,83 +1,84 @@
-# Répartition Complète des Tâches — Équipe Éco-Responsable (5 Membres)
+# Répartition Complète des Tâches & Planning de Travail — Équipe Éco-Responsable (5 Membres)
 
-**Objectif :** Coordonner efficacement les 5 membres de l'équipe internationale (Cameroun & Vietnam) jusqu'à la soumission Étape 1 (**gel interne : 8 février 2027**, **échéance officielle Agorize : 15 février 2027 à 23h59 UTC+1**) et préparer la transition vers le pilote Cameroun.
+**Objectif :** Coordonner efficacement les **5 membres** de l'équipe internationale (Cameroun & Vietnam) sur l'ensemble des livrables — **documentation, présentation PowerPoint améliorée, prototype Démo MVP, vidéo teasing/démo et publication officielle sur la page du concours Agorize** — jusqu'à l'échéance de l'Étape 1 (**gel interne : 8 février 2027**, **date limite Agorize : 15 février 2027 à 23h59 UTC+1**).
 
 ---
 
-## 1. Profils, Stacks & Pôles de Responsabilité
+## 1. Profils, Stacks & Pôles de Responsabilité (5/5 Membres)
 
-| # | Membre | Pays / Fus. Horaire | Stack / Spécialité confirmée | Statut confirmation WhatsApp | Pôle principal |
+| # | Membre | Pays / Fus. Horaire | Stack / Spécialité | Statut confirmation WhatsApp | Pôle principal |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Nghomsi Feukouo Ravel** *(« The codex » — Chef d'équipe)* | Cameroun (UTC+1) | **Project Management & Programmation** (Architecture produit, full-stack, coordination) | Confirmé (03/12) | Pilotage projet, cahier des charges, coordination technique, intégration & soumission Agorize |
-| 2 | **Ngô Xuan Nam** | Vietnam (UTC+7) | **Sustainability & Supply Chain** (Reverse Logistics, Business Analytics, MRV) | Confirmé (03/12) | Framework Supply Chain, logistique inverse BTP (Eiffage), modèle de coûts & méthodologie de mesure d'impact (MRV) |
+| 1 | **Nghomsi Feukouo Ravel** *(« The codex » — Chef d'équipe)* | Cameroun (UTC+1) | **Project Management & Programmation** (Architecture produit, full-stack, coordination) | Confirmé (03/12) | Pilotage projet, cahier des charges, coordination technique, intégration MVP & soumission Agorize |
+| 2 | **Ngô Xuan Nam** | Vietnam (UTC+7) | **Sustainability & Supply Chain** (Reverse Logistics, Business Analytics, MRV) | Confirmé (03/12) | Framework Supply Chain, logistique inverse BTP (Eiffage), coûts OPEX/CAPEX & méthodologie de mesure d'impact (MRV) |
 | 3 | **Meli William** *(ICT4D)* | Cameroun (UTC+1) | **Backend & Bases de données** (API, BDD, réseaux, génie logiciel, mobile) | Confirmé (03/12) | Architecture Backend/BDD du MVP, logique collecte/tri/marketplace, modèle opérationnel opérateurs |
-| 4 | **Judith Oceanne / Nadia~** *(harmoniser nom civil vs. pseudo)* | Cameroun (UTC+1) | **Frontend & Graphic Design** (UI/UX, design deck, intégration web) | Confirmé (03/12) | Refonte visuelle du Deck Eiffage, maquettes UI/UX, développement Frontend Web du MVP & visuels vidéo |
-| 5 | **Oumou Tourab Aliyatou Rachid** | Cameroun (UTC+1) | **Software Development** (Flutter, React, Java, JS, HTML/CSS — *source fiche Agorize*) | *À reconfirmer sur le groupe* | Développement App Mobile / Frontend (Flutter/React), parcours citoyen & agent trieur, tests QA |
-
-> **Point de coordination urgent :** Confirmer dès cette semaine sur le groupe WhatsApp : (1) le stack prioritaire et la disponibilité d'**Oumou Tourab Aliyatou Rachid**, et (2) la correspondance exacte entre le pseudo **Nadia~** et les 5 membres inscrits sur Agorize.
+| 4 | **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~`)* | Cameroun (UTC+1) | **Frontend, Graphic Design & UI/UX** (Flutter, React, Java, JS, HTML/CSS) | Confirmée (03/12) | Refonte visuelle du Deck Eiffage, maquettes UI/UX, développement Frontend Web/Mobile du MVP & habillage vidéo |
+| 5 | **Judith Oceanne** | Cameroun (UTC+1) | **Informatique, Produit, QA & Terrain** *(Faculté d'informatique)* | *Stack précis à reconfirmer sur le groupe* | Tests QA du MVP, parcours utilisateur/terrain, préparation des données de démo, relecture & checklist Agorize |
 
 ---
 
-## 2. Matrice Détaillée des Tâches & Échéances (Décembre 2026 – Février 2027)
+## 2. Planning Maître des Livrables (Incluant Démo MVP, Vidéo & Mise en Ligne Concours)
 
-### Jalons Globaux
-- **J1 — 10 décembre 2026 :** Validation définitive des documents de cadrage (Spécifications, Roadmap, Supply Chain/MRV, Impact Économie/Emploi).
-- **J2 — 20 décembre 2026 :** Deck Eiffage v2 affiné et validé par toute l'équipe.
-- **J3 — 25 janvier 2027 :** Prototype démonstrateur (MVP) déployé et testable.
-- **J4 — 05 février 2027 :** Vidéo teasing/démo (1 min 45 – 2 min) montée et sous-titrée.
-- **J5 — 08 février 2027 :** Gel interne et audit final complet.
-- **J6 — 15 février 2027 (23h59 UTC+1) :** Soumission officielle sur Agorize.
+| Phase / Livrable Clé | Dates de réalisation | Responsables | Critère de validation |
+| :--- | :--- | :--- | :--- |
+| **L1 — Validation Documentation complète** (Spécifications, Roadmap, Supply Chain/MRV, Économie/Emploi) | **03 – 12 déc. 2026** | Ravel, Ngô Nam, William | Tous les DOCX/PDF validés et commités sur Git |
+| **L2 — Amélioration du PowerPoint Eiffage (v2)** (UVP, flux matières, modèle financier par acteur, emploi, MRV) | **12 – 20 déc. 2026** | Oumou (`Nadia~`), Ravel, Ngô Nam | PPTX + PDF sans texte coupé, validé par les 5 membres |
+| **L3 — Réalisation de la Démo MVP (Prototype fonctionnel)** (Backend/BDD + App/Web Citoyen, Trieur, Back-office, Marketplace + BTP) | **21 déc. 2026 – 25 janv. 2027** | William (Backend), Oumou (`Nadia~`) (Frontend/UI), Ravel (Intégration), Judith (QA & données) | URL de démo live stable + 3 parcours testés sans bug |
+| **L4 — Tournage, Capture & Montage de la Vidéo Démo/Teasing** (1 min 45 – 2 min 00, 1080p, sous-titres FR) | **26 janv. – 05 fév. 2027** | Ravel (Coordination), Oumou (`Nadia~`) (Montage/Design), Tous (Rushs CM + VN) | Fichier MP4 1080p sous-titré FR, audio clair, validé par l'équipe |
+| **L5 — Gel interne & Audit final de cohérence** | **06 – 08 fév. 2027** | Judith, Ravel, Ngô Nam | Cohérence 100 % entre Deck PDF, Questionnaire Agorize, Démo et Vidéo |
+| **L6 — Publication & Soumission sur la page du concours Agorize** (Upload Deck PDF + Vidéo + Questionnaire + Lien Démo) | **09 – 12 fév. 2027** *(limite absolue : 15 fév. 23h59 UTC+1)* | Ravel (Soumission officielle) + vérification par les 4 coéquipiers | Confirmation de soumission complète sur le portail Agorize (ID `68322`) |
 
 ---
 
-### 2.1. Nghomsi Feukouo Ravel *(Chef d'équipe — Project Management & Programmation)*
-| Tâche | Livrable attendu | Échéance |
-| :--- | :--- | :--- |
-| Structurer le dépôt Git et pré-produire les documents de cadrage | Dépôt Git à jour (2 dossiers : Concours + Cameroun) | **05 déc. 2026** |
-| Animer les points hebdomadaires (1x/semaine, 30 min, fuseaux CM/VN) | Comptes rendus & suivi des blocages | **Hebdomadaire** |
-| Consolider le volet Économie, Emploi & « Villes Propres » dans le rapport | Section validée + cohérence globale du dossier | **12 déc. 2026** |
-| Co-développer l'intégration API ↔ Frontend & module Marketplace/BTP (MVP) | Code fusionné sur branche démo | **18 janv. 2027** |
-| Piloter la capture démo, la relecture finale et le dépôt Agorize | Dossier complet soumis sur Agorize | **08 fév. 2027** *(soumission ≤ 15 fév.)* |
+## 3. Matrice Détaillée des Tâches par Membre
 
-### 2.2. Ngô Xuan Nam *(Lead Sustainability, Supply Chain & Business Analytics)*
+### 3.1. Nghomsi Feukouo Ravel *(Chef d'équipe — Project Management & Programmation)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
-| Finaliser la cartographie des flux de matières (déchets ménagers + BTP) | Schéma & tableau détaillé des flux | **10 déc. 2026** |
-| Construire le modèle de coûts opérationnels (CAPEX/OPEX) & responsabilités | Tableau financier & matrice acteurs | **14 déc. 2026** |
-| Définir la méthodologie MRV (hypothèses chiffrées, baselines, calcul CO2) | Fiche méthodologique KPIs & impact justifié | **14 déc. 2026** |
-| Rédiger l'argumentaire **Reverse Logistics BTP** spécifique au jury Eiffage | Encadré/slides Eiffage intégrés au deck | **17 déc. 2026** |
-| Enregistrer son segment vidéo (15–20 s, depuis le Vietnam) + relecture finale | Rush vidéo HD + validation chiffres finaux | **30 janv. 2027** |
+| Structurer le dépôt Git, les documents DOCX/PDF et la répartition d'équipe | Dépôt Git complet (2 sous-dossiers : Concours + Cameroun) | **05 déc. 2026** |
+| Animer les points hebdomadaires (1x/semaine, 30 min, créneau CM/VN) | Suivi d'avancement & levée des blocages | **Hebdomadaire** |
+| Consolider le volet « Comment chaque acteur gagne de l'argent & Emploi » | Section validée dans les rapports & le PowerPoint | **12 déc. 2026** |
+| Co-développer l'intégration API ↔ Frontend & module Marketplace/BTP (Démo MVP) | Code fusionné et déployé en ligne | **20 janv. 2027** |
+| Coordonner le tournage, relire tous les livrables et **publier le dossier + la vidéo sur la page Agorize** | Candidature complète soumise sur Agorize (`68322`) | **09 – 12 fév. 2027** |
 
-### 2.3. Meli William *(Lead Backend, Bases de données & Modèle Opérateur)*
+### 3.2. Ngô Xuan Nam *(Lead Sustainability, Supply Chain & Business Analytics)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
-| Détailler le workflow opérationnel **tri aux points de collecte + opérateur-recycleur (modèle Camtel)** | Contribution validée dans les spécifications | **08 déc. 2026** |
-| Concevoir le schéma de base de données (utilisateurs, signalements, points de tri, lots marketplace, transactions) | MCD/MLD + scripts de migration | **22 déc. 2026** |
+| Valider et enrichir la cartographie des flux matières (déchets ménagers + BTP) | Schéma & tableau des flux validés | **10 déc. 2026** |
+| Consolider le modèle de coûts opérationnels (CAPEX/OPEX) & méthodologie MRV | Fiche hypothèses chiffrées, baselines M0 et formule CO2 | **14 déc. 2026** |
+| Finaliser l'argumentaire **Reverse Logistics BTP** spécifique au jury Eiffage | Contenu intégré au PowerPoint v2 | **17 déc. 2026** |
+| Enregistrer son intervention vidéo HD (15–20 s depuis le Vietnam) | Rush vidéo envoyé à l'équipe | **30 janv. 2027** |
+| Audit final de cohérence chiffrée avant mise en ligne sur Agorize | Feu vert analytique | **07 fév. 2027** |
+
+### 3.3. Meli William *(Lead Backend, Bases de données & Modèle Opérateur)*
+| Tâche | Livrable attendu | Échéance |
+| :--- | :--- | :--- |
+| Valider le workflow terrain **tri aux points de collecte + modèle opérateur-recycleur (Camtel)** | Contribution validée dans les spécifications | **08 déc. 2026** |
+| Concevoir le schéma de base de données (utilisateurs, signalements, points de tri, lots, transactions) | MCD/MLD + migrations BDD | **22 déc. 2026** |
 | Développer l'API Backend REST du MVP (auth, signalements, back-office, marketplace) | API déployée + documentation endpoints | **12 janv. 2027** |
-| Implémenter le simulateur USSD/SMS & jeu de données réalistes (Yaoundé + chantier BTP) | Endpoints de démo stables et peuplés | **20 janv. 2027** |
-| Tests de charge, sécurisation basique & support démo vidéo | Environnement démo 100 % fonctionnel | **25 janv. 2027** |
+| Implémenter le simulateur USSD/SMS & jeu de données réalistes (Yaoundé + chantier BTP) | Environnement Backend démo stable | **22 janv. 2027** |
+| Enregistrer sa séquence voix/vidéo (modèle terrain & backend) + support technique démo | Rush vidéo + serveur démo 100 % disponible | **30 janv. 2027** |
 
-### 2.4. Nadia~ / Judith Oceanne *(Lead Frontend, UI/UX & Graphic Design)*
+### 3.4. Oumou Tourab Aliyatou Rachid *(alias `Nadia~` — Lead Frontend, UI/UX & Graphic Design)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
-| Concevoir les maquettes UI/UX des 3 écrans clés du MVP (Citoyen, Back-office, Marketplace) | Maquettes Figma / visuels validés | **15 déc. 2026** |
-| Affiner graphiquement le **Deck officiel Eiffage** (intégration flux matières, UVP, emploi, MRV) | PPTX + PDF haute qualité sans texte coupé | **20 déc. 2026** |
-| Développer le Frontend Web (Back-office Opérateur/Commune + Marketplace B2B/B2C) | Interface Web responsive connectée à l'API | **18 janv. 2027** |
-| Créer les habillages graphiques, écrans titres et sous-titres de la vidéo démo | Assets graphiques vidéo + miniature | **02 fév. 2027** |
+| Concevoir les maquettes UI/UX des 3 écrans clés du MVP (Citoyen/Trieur, Back-office, Marketplace) | Maquettes validées | **15 déc. 2026** |
+| Finaliser le design visuel du **PowerPoint officiel Eiffage amélioré** (slides propres, schémas, logos) | PPTX + PDF haute définition | **20 déc. 2026** |
+| Développer le Frontend Web & les écrans Mobile (React/Flutter) connectés à l'API MVP | Interfaces complètes et fluides pour la démo | **20 janv. 2027** |
+| Réaliser l'habillage graphique, les écrans titres, le montage et les **sous-titres FR** de la vidéo démo | Vidéo MP4 1080p prête à poster sur Agorize | **05 fév. 2027** |
 
-### 2.5. Oumou Tourab Aliyatou Rachid *(Développement Mobile/Frontend & QA)*
+### 3.5. Judith Oceanne *(Informatique, Produit, QA & Terrain)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
-| Confirmer son créneau de disponibilité et son stack prioritaire (Flutter ou React) | Validation dans le groupe équipe | **06 déc. 2026** |
-| Développer les écrans **App Mobile Citoyen & Agent Trieur** (signalement photo/GPS + saisie poids trié) | Prototype mobile (Flutter ou Web App mobile) connecté à l'API | **18 janv. 2027** |
-| Réaliser les tests utilisateurs & QA (parcours hors-ligne, ergonomie, bugs) | Rapport de tests + correctifs appliqués | **25 janv. 2027** |
-| Participer au tournage des séquences démo mobile + relecture du questionnaire Agorize | Rushs démo mobile + checklist vérifiée | **02 fév. 2027** |
+| Confirmer son créneau de disponibilité et son rôle technique prioritaire sur le groupe | Validation dans le groupe WhatsApp | **06 déc. 2026** |
+| Préparer les scénarios de test et jeux de données réalistes (quartiers Yaoundé, photos types, tarifs locaux) | Jeu de données & scénarios utilisateurs | **12 janv. 2027** |
+| Exécuter les tests QA complets de la **Démo MVP** (mobile, back-office, marketplace, mode hors-ligne) | Rapport de bugs + validation qualité | **25 janv. 2027** |
+| Participer au tournage des séquences terrain/démo + vérifier la checklist complète du portail Agorize | Rushs démo + checklist soumission validée à 100 % | **07 fév. 2027** |
 
 ---
 
-## 3. Règles de Fonctionnement & Gestion des Fuseaux Horaires (Cameroun UTC+1 / Vietnam UTC+7)
+## 4. Règles de Fonctionnement & Fuseaux Horaires (Cameroun UTC+1 / Vietnam UTC+7)
 
 - **Décalage horaire :** +6 heures entre le Cameroun et le Vietnam.
-- **Créneau optimal de réunion synchrone :** **12h00 – 14h00 (heure Cameroun)** = **18h00 – 20h00 (heure Vietnam)** (ou week-end matin CM / après-midi VN).
-- **Workflow Git :** Toute modification de documentation ou de code passe par des commits clairs et réguliers sur le dépôt `https://github.com/Masteroy12345/ECO`.
-- **Règle d'alerte :** En cas de blocage > 48h sur une tâche, prévenir immédiatement Ravel pour réallocation rapide sans compromettre le gel du 8 février 2027.
+- **Créneau optimal de réunion hebdomadaire :** **12h00 – 14h00 (Cameroun)** = **18h00 – 20h00 (Vietnam)** (ou week-end).
+- **Workflow Git :** Commits réguliers sur `https://github.com/Masteroy12345/ECO`.
+- **Règle d'alerte :** En cas de blocage > 48h, prévenir immédiatement Ravel afin de garantir le gel du **8 février 2027** et la mise en ligne sur Agorize dès le **9–12 février 2027**.

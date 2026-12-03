@@ -11,10 +11,10 @@ Le deck actuel est court et explicite, mais les échanges d'équipe ont mis en �
 | # | Point à renforcer dans le Deck | Ce qui change concrètement | Porteur |
 | :---: | :--- | :--- | :--- |
 | 1 | **Clarifier la hiérarchie Cœur vs. Modules** | Positionner explicitement la **gestion des déchets ménagers et le recyclage** comme cœur primaire, et les modules **Marketplace + Réemploi BTP / Reverse Logistics** comme accélérateurs économiques & industriels (pertinence Eiffage). | Ravel & William |
-| 2 | **Ajouter une slide / bloc « Proposition de Valeur Unique (UVP) »** | Tableau comparatif visuel (3 colonnes) montrant ce qui nous différencie des apps civic-tech classiques et des marketplaces B2B classiques. | Ngô Nam & Nadia~ |
+| 2 | **Ajouter une slide / bloc « Proposition de Valeur Unique (UVP) »** | Tableau comparatif visuel (3 colonnes) montrant ce qui nous différencie des apps civic-tech classiques et des marketplaces B2B classiques. | Ngô Nam & Oumou (`Nadia~`) |
 | 3 | **Schématiser le flux de matières & le modèle opérationnel terrain** | Intégrer le schéma : *Ménages → Tri par agents aux points de collecte → Collecte optimisée → Valorisation par opérateur (modèle Camtel) + Recycleurs tiers → Marché*, avec responsabilités et coûts clés. | Ngô Nam & William |
 | 4 | **Crédibiliser les KPIs & la trajectoire de déploiement** | Ajouter la note méthodologique MRV (baseline M0, pesée, GPS, facteurs ADEME/GIEC) et ancrer le **pilote concret Cameroun (1 arrondissement Yaoundé)** comme preuve de concept avant Afrique → Monde. | Ngô Nam & Ravel |
-| 5 | **Mettre en avant l'impact Emploi & « Villes Propres »** | Ajouter un encadré chiffré sur la création d'emplois formels (collecteurs, agents trieurs, agents de valorisation/recyclage) et la contribution directe aux municipalités. | Ravel & Nadia~ |
+| 5 | **Mettre en avant la création de valeur par acteur, l'Emploi & « Villes Propres »** | Ajouter une slide dédiée expliquant **comment chaque acteur gagne de l'argent**, la création d'emplois formels (collecteurs, agents trieurs, agents de valorisation/recyclage) et la contribution directe aux municipalités. | Ravel & Oumou (`Nadia~`) |
 
 ---
 
@@ -22,10 +22,10 @@ Le deck actuel est court et explicite, mais les échanges d'équipe ont mis en �
 
 > **Règle d'or :** Pas besoin d'un produit fini en production pour l'Étape 1 — il faut un **prototype cliquable et fonctionnel sur 3 parcours clés**, fluide, crédible et présenté honnêtement comme *« prototype démonstrateur (MVP) »*.
 
-### Architecture technique légère recommandée pour la démo (livrable 25 janvier 2027)
-- **Backend & BDD (William + Ravel) :** API REST (Node.js/Express ou FastAPI/Django + PostgreSQL/PostGIS ou SQLite/Supabase) hébergée sur un serveur gratuit/léger (Render / Railway / VPS).
-- **Frontend Web Back-office & Marketplace (Nadia~ + Ravel) :** React / Next.js ou Vue avec carte interactive (Leaflet / OpenStreetMap) + tableau de bord KPIs.
-- **Interface Mobile Citoyen & Agent Trieur (Oumou + William) :** Flutter ou Progressive Web App (PWA) mobile-first démontrant le mode hors-ligne + un simulateur visuel de menu **USSD (`*123#`)**.
+### Architecture technique légère recommandée pour la démo (Réalisation : 21 déc. 2026 – 25 janv. 2027)
+- **Backend & BDD (William + Ravel) :** API REST (Node.js/Express ou FastAPI/Django + PostgreSQL/PostGIS ou SQLite/Supabase) hébergée sur un serveur accessible en ligne (Render / Railway / VPS).
+- **Frontend Web Back-office & Marketplace (Oumou `Nadia~` + Ravel) :** React / Next.js avec carte interactive (Leaflet / OpenStreetMap) + tableau de bord KPIs.
+- **Interface Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith) :** Flutter ou Progressive Web App (PWA) mobile-first démontrant le mode hors-ligne + un simulateur visuel de menu **USSD (`*123#`)**.
 
 ### Les 3 Parcours à démontrer (scénario bout-en-bout)
 1. **Parcours 1 — Citoyen & Agent Trieur (Mobile + USSD) :**
@@ -46,11 +46,17 @@ Le deck actuel est court et explicite, mais les échanges d'équipe ont mis en �
 - **Structure minutée :**
   - `0:00 – 0:20` : **Accroche & Problème** (visuels déchets urbains + chiffre mondial 2 milliards de tonnes + > 35 % BTP en Europe) — *Voix Ravel*.
   - `0:20 – 0:45` : **Notre Solution & Innovation Terrain** (collecte ménagère + tri assisté aux points de collecte créateur d'emplois + modèle opérateur-recycleur) — *Voix William*.
-  - `0:45 – 1:15` : **Démonstration Live du Prototype (MVP)** (capture d'écran fluide des 3 parcours : Mobile/USSD → Back-office → Marketplace + lot BTP) — *Montage Nadia~ & Oumou*.
-  - `1:15 – 1:35` : **Supply Chain, Reverse Logistics & Impact Mesurable (MRV)** (pilote Cameroun → Afrique → Monde, pertinence Eiffage, emplois créés) — *Intervention vidéo Ngô Nam (Vietnam)*.
+  - `0:45 – 1:15` : **Démonstration Live du Prototype (MVP)** (capture d'écran fluide des 3 parcours : Mobile/USSD → Back-office → Marketplace + lot BTP) — *Montage Oumou (`Nadia~`) & tests Judith*.
+  - `1:15 – 1:35` : **Supply Chain, Reverse Logistics & Impact Mesurable (MRV)** (pilote Cameroun → Afrique → Monde, pertinence Eiffage, revenus par acteur & emplois créés) — *Intervention vidéo Ngô Nam (Vietnam)*.
   - `1:35 – 1:55` : **Équipe internationale & Appel à l'action** (*« Avec Éco-Responsable, faisons entrer chaque ville dans la boucle »*) — *Équipe complète*.
 
-### Planning Vidéo
-- **25 janv. 2027 :** Gel de la démo MVP + enregistrement des captures écran.
+### Planning Vidéo & Publication sur la Page du Concours Agorize
+- **25 janv. 2027 :** Gel de la démo MVP + enregistrement des captures écran HD.
 - **30 janv. 2027 :** Réception de tous les rushs vidéo (Cameroun + Vietnam).
-- **05 fév. 2027 :** Montage final, sous-titrage FR et validation équipe.
+- **05 fév. 2027 :** Montage final, sous-titrage FR et validation par les 5 membres.
+- **08 fév. 2027 :** Gel interne définitif (Deck PDF, Vidéo MP4, Questionnaire, URL démo MVP).
+- **09 – 12 fév. 2027 (Publication officielle — marge de sécurité avant le 15 fév. 23h59 UTC+1) :**
+  1. Téléverser le **Deck PDF final** sur la page de participation Agorize (ID `68322`).
+  2. Poster la **Vidéo Teasing/Démo** dans le champ vidéo de la page du concours (ou lien YouTube non répertorié / MP4 selon l'interface Agorize).
+  3. Renseigner le **lien vers le prototype démo MVP** dans le questionnaire et vérifier tous les champs.
+  4. Vérifier l'acceptation du règlement par les **5 membres** et valider la soumission définitive.

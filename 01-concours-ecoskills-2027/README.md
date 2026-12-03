@@ -15,7 +15,7 @@
 | [`02-roadmap-concours-et-deploiement-global.md`](./02-roadmap-concours-et-deploiement-global.md) | Feuille de route concours (Déc. 2026 → Juin 2027) reliée à la trajectoire globale (Cameroun → Afrique → Monde) | Ravel |
 | [`03-supply-chain-reverse-logistics-et-impact.md`](./03-supply-chain-reverse-logistics-et-impact.md) | Framework Supply Chain, flux matières, logistique inverse BTP, modèle économique, emploi et méthodologie de mesure d'impact (MRV / KPIs) | Ngô Xuan Nam & Ravel |
 | [`04-repartition-taches-equipe-et-echeances.md`](./04-repartition-taches-equipe-et-echeances.md) | Répartition complète des tâches des 5 membres, stacks techniques et échéances précises | Ravel (Coordination) |
-| [`05-plan-affinement-presentation-et-demo-mvp.md`](./05-plan-affinement-presentation-et-demo-mvp.md) | Plan d'amélioration du Deck Eiffage (réponses aux remarques équipe), cahier démo MVP et scénario vidéo | Nadia~, Oumou, William & Ravel |
+| [`05-plan-affinement-presentation-et-demo-mvp.md`](./05-plan-affinement-presentation-et-demo-mvp.md) | Plan d'amélioration du Deck Eiffage, cahier démo MVP, scénario vidéo et publication sur la page concours Agorize | Oumou (`Nadia~`), William, Judith & Ravel |
 | [`docs-existants/`](./docs-existants/) | Version initiale des documents Agorize (Fiche participant, Rapport complet, Script pitch, Synthèse, Proposition vidéo) | Archive de référence |
 
 ---
