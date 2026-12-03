@@ -16,6 +16,8 @@
 | [`03-supply-chain-reverse-logistics-et-impact.md`](./03-supply-chain-reverse-logistics-et-impact.md) | Framework Supply Chain, flux matières, logistique inverse BTP, modèle économique, emploi et méthodologie de mesure d'impact (MRV / KPIs) | Ngô Xuan Nam & Ravel |
 | [`04-repartition-taches-equipe-et-echeances.md`](./04-repartition-taches-equipe-et-echeances.md) | Répartition complète des tâches des 5 membres, stacks techniques et échéances précises | Ravel (Coordination) |
 | [`05-plan-affinement-presentation-et-demo-mvp.md`](./05-plan-affinement-presentation-et-demo-mvp.md) | Plan d'amélioration du Deck Eiffage, cahier démo MVP, scénario vidéo et publication sur la page concours Agorize | Oumou (`Nadia~`), William, Judith & Ravel |
+| [`Presentation_Eco_Responsable_EcoSkills2027_v2_Amelioree.pptx`](./Presentation_Eco_Responsable_EcoSkills2027_v2_Amelioree.pptx) | **PowerPoint amélioré (14 slides)** intégrant UVP, flux matières + modèle Camtel, revenus par acteur & emploi, MRV et trajectoire Cameroun → Afrique → Monde | Équipe complète |
+| [`exports-docx/`](./exports-docx/) & [`exports-pdf/`](./exports-pdf/) | **Exports officiels Word (`.docx`) et PDF (`.pdf`)** de chacun des 5 documents avec logo, visuels, tableaux stylisés et pagination | Générateur `scripts/build_docs.py` |
 | [`docs-existants/`](./docs-existants/) | Version initiale des documents Agorize (Fiche participant, Rapport complet, Script pitch, Synthèse, Proposition vidéo) | Archive de référence |
 
 ---

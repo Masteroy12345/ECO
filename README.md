@@ -47,4 +47,8 @@ Dossier dédié à la mise en œuvre opérationnelle réelle du projet, **en com
 | **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~`)* | Cameroun — UY1 (École d'ingénieur) | Frontend, Graphic Design, UI/UX & Software Development (Flutter, React, Java, JS, HTML/CSS) |
 | **Judith Oceanne** | Cameroun — Faculté d'informatique | Informatique, Produit, QA & Terrain *(confirmation stack WhatsApp en cours)* |
 
-> **Archive d'origine :** Le fichier [`Archive.zip`](./Archive.zip) contient l'ensemble des visuels, présentations PowerPoint/PDF et dossiers institutionnels initiaux (dont le dossier HYSACAM).
+> **Exports & Génération automatique :**
+> - Chaque document des deux sous-dossiers dispose de son export **Word (`.docx`)** et **PDF (`.pdf`)** illustré avec le logo officiel dans `exports-docx/` et `exports-pdf/`.
+> - Le PowerPoint amélioré (14 slides) se trouve dans [`01-concours-ecoskills-2027/Presentation_Eco_Responsable_EcoSkills2027_v2_Amelioree.pptx`](./01-concours-ecoskills-2027/Presentation_Eco_Responsable_EcoSkills2027_v2_Amelioree.pptx).
+> - Les scripts de régénération automatique sont dans [`scripts/build_docs.py`](./scripts/build_docs.py) et [`scripts/build_pptx.py`](./scripts/build_pptx.py), et les logos/visuels dans [`assets/`](./assets/).
+> - **Archive d'origine :** Le fichier [`Archive.zip`](./Archive.zip) est conservé comme sauvegarde initiale.
