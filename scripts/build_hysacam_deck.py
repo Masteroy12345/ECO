@@ -286,7 +286,7 @@ def main():
     p3.space_before = Pt(14)
     r3 = p3.add_run()
     r3.text = (
-        "Porteur : Collectif Kernel Forge (UY1) · Lead Dev : Nghomsi Feukouo Ravel\n"
+        "Porteur : Collectif Kernel Forge (Université de Yaoundé I) & notre collaborateur vietnamien Ngô Xuan Nam (Supply Chain)\n"
         "Version internationale en cours de soumission au Tech Challenge EcoSkills 2027 (Eiffage / Agorize — ID 68322)"
     )
     r3.font.name = "Calibri"
@@ -544,9 +544,13 @@ def main():
     rc1.font.bold = True
     rc1.font.color.rgb = C_PRIMARY
     rc2 = ctf.add_paragraph().add_run()
-    rc2.text = "Nghomsi Feukouo Ravel\nChef d'équipe & Lead Dev\n\nÉquipe CM / VN :\nMeli William · Oumou (Nadia~)\nNgô Xuan Nam · Judith Oceanne"
+    rc2.text = (
+        "Tout le collectif technologique\nKernel Forge (Univ. Yaoundé I)\n"
+        "Coordination & Lead Dev :\nNghomsi Feukouo Ravel\n\n"
+        "Collaborateur international :\nNgô Xuan Nam (Vietnam —\nSupply Chain & Sustainability)"
+    )
     rc2.font.name = "Calibri"
-    rc2.font.size = Pt(8.0)
+    rc2.font.size = Pt(7.9)
     rc2.font.color.rgb = C_DARK
 
     OUT_HYSACAM.parent.mkdir(parents=True, exist_ok=True)
