@@ -9,11 +9,11 @@
 
 | Membre | Rôle Phase 1 (Implémentation Cameroun) | Livrables clés Phase 1 |
 | :--- | :--- | :--- |
-| **Nghomsi Feukouo Ravel** *(Cameroun)* | **Directeur Produit & Partenariats locaux** | Convention pilote (HYSACAM, Mairie d'arrondissement, CUY), levée de financements/subventions (FEICOM, AFD, GIZ, concours), pilotage sprints |
-| **Meli William** *(Cameroun)* | **Lead Backend, Infrastructure & Intégrations Télécoms** | API production scalable, PostgreSQL/PostGIS, intégration passerelles **USSD/SMS** (MTN/Orange/Camtel) et paiements **MTN MoMo / Orange Money** |
-| **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~` — Cameroun)* | **Lead Frontend, UI/UX, Mobile & Graphic Design** | Back-office Web Opérateur/Mairie, interface Marketplace, App mobile légère (< 15 Mo, Flutter/React) et supports visuels « Villes Propres » |
-| **Judith Oceanne** *(Cameroun)* | **Lead Produit, QA & Déploiement Terrain** | Tests terrain offline-first dans l'arrondissement pilote, formation des agents trieurs, suivi qualité des pesées et relation usagers |
-| **Ngô Xuan Nam** *(Vietnam — Appui Stratégique)* | **Lead Supply Chain, Analytics & Audit MRV** | Suivi mensuel des KPIs MRV (tonnages, km économisés, CO2 évité), optimisation logistique des flux matières, structuration du modèle de duplication Afrique → Asie → Monde |
+| **Nghomsi Feukouo Ravel** *(Cameroun — Chef d'équipe)* | **Lead Dev (Direction Technique), Produit & Partenariats locaux** | Architecture technique globale & revue de code, convention pilote (HYSACAM, Mairie, CUY), levée de financements (FEICOM, AFD, GIZ, concours), pilotage sprints |
+| **Meli William** *(Cameroun)* | **Développeur Backend, BDD & Intégrations Télécoms** | API production scalable, PostgreSQL/PostGIS, intégration passerelles **USSD/SMS** (MTN/Orange/Camtel) et paiements **MTN MoMo / Orange Money** |
+| **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~` — Cameroun)* | **Développeuse Frontend, Mobile, UI/UX & Graphic Design** | Back-office Web Opérateur/Mairie, interface Marketplace, App mobile légère (< 15 Mo, Flutter/React) et supports visuels « Villes Propres » |
+| **Judith Oceanne** *(Cameroun)* | **Produit, QA & Déploiement Terrain** | Tests terrain offline-first dans l'arrondissement pilote, formation des agents trieurs, suivi qualité des pesées et relation usagers |
+| **Ngô Xuan Nam** *(Vietnam — Appui Stratégique)* | **Supply Chain, Analytics & Audit MRV** | Suivi mensuel des KPIs MRV (tonnages, km économisés, CO2 évité), optimisation logistique des flux matières, structuration du modèle de duplication Afrique → Asie → Monde |
 
 ---
 

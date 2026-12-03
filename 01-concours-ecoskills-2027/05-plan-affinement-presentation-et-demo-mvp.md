@@ -23,8 +23,9 @@ Le deck actuel est court et explicite, mais les échanges d'équipe ont mis en �
 > **Règle d'or :** Pas besoin d'un produit fini en production pour l'Étape 1 — il faut un **prototype cliquable et fonctionnel sur 3 parcours clés**, fluide, crédible et présenté honnêtement comme *« prototype démonstrateur (MVP) »*.
 
 ### Architecture technique légère recommandée pour la démo (Réalisation : 21 déc. 2026 – 25 janv. 2027)
-- **Backend & BDD (William + Ravel) :** API REST (Node.js/Express ou FastAPI/Django + PostgreSQL/PostGIS ou SQLite/Supabase) hébergée sur un serveur accessible en ligne (Render / Railway / VPS).
-- **Frontend Web Back-office & Marketplace (Oumou `Nadia~` + Ravel) :** React / Next.js avec carte interactive (Leaflet / OpenStreetMap) + tableau de bord KPIs.
+- **Direction Technique & Intégration (Lead Dev : Ravel, Chef d'équipe) :** Architecture full-stack, coordination Git, intégration API/Front/Mobile et déploiement de la démo live.
+- **Backend & BDD (William + Lead Dev Ravel) :** API REST (Node.js/Express ou FastAPI/Django + PostgreSQL/PostGIS ou SQLite/Supabase) hébergée sur un serveur accessible en ligne (Render / Railway / VPS).
+- **Frontend Web Back-office & Marketplace (Oumou `Nadia~` + Lead Dev Ravel) :** React / Next.js avec carte interactive (Leaflet / OpenStreetMap) + tableau de bord KPIs.
 - **Interface Mobile Citoyen & Agent Trieur (Oumou `Nadia~` + William + QA Judith) :** Flutter ou Progressive Web App (PWA) mobile-first démontrant le mode hors-ligne + un simulateur visuel de menu **USSD (`*123#`)**.
 
 ### Les 3 Parcours à démontrer (scénario bout-en-bout)

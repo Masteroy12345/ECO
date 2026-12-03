@@ -8,9 +8,9 @@
 
 | # | Membre | Pays / Fus. Horaire | Stack / Spécialité | Statut confirmation WhatsApp | Pôle principal |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Nghomsi Feukouo Ravel** *(« The codex » — Chef d'équipe)* | Cameroun (UTC+1) | **Project Management & Programmation** (Architecture produit, full-stack, coordination) | Confirmé (03/12) | Pilotage projet, cahier des charges, coordination technique, intégration MVP & soumission Agorize |
+| 1 | **Nghomsi Feukouo Ravel** *(« The codex » — Chef d'équipe & **Lead Dev**)* | Cameroun (UTC+1) | **Lead Dev (Full-Stack), Architecture & Project Management** | Confirmé (03/12) | **Direction technique & Lead Dev**, pilotage projet, cahier des charges, intégration MVP & soumission Agorize |
 | 2 | **Ngô Xuan Nam** | Vietnam (UTC+7) | **Sustainability & Supply Chain** (Reverse Logistics, Business Analytics, MRV) | Confirmé (03/12) | Framework Supply Chain, logistique inverse BTP (Eiffage), coûts OPEX/CAPEX & méthodologie de mesure d'impact (MRV) |
-| 3 | **Meli William** *(ICT4D)* | Cameroun (UTC+1) | **Backend & Bases de données** (API, BDD, réseaux, génie logiciel, mobile) | Confirmé (03/12) | Architecture Backend/BDD du MVP, logique collecte/tri/marketplace, modèle opérationnel opérateurs |
+| 3 | **Meli William** *(ICT4D)* | Cameroun (UTC+1) | **Backend & Bases de données** (API, BDD, réseaux, génie logiciel, mobile) | Confirmé (03/12) | Développement Backend/BDD du MVP, logique collecte/tri/marketplace, modèle opérationnel opérateurs |
 | 4 | **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~`)* | Cameroun (UTC+1) | **Frontend, Graphic Design & UI/UX** (Flutter, React, Java, JS, HTML/CSS) | Confirmée (03/12) | Refonte visuelle du Deck Eiffage, maquettes UI/UX, développement Frontend Web/Mobile du MVP & habillage vidéo |
 | 5 | **Judith Oceanne** | Cameroun (UTC+1) | **Informatique, Produit, QA & Terrain** *(Faculté d'informatique)* | *Stack précis à reconfirmer sur le groupe* | Tests QA du MVP, parcours utilisateur/terrain, préparation des données de démo, relecture & checklist Agorize |
 
@@ -31,7 +31,7 @@
 
 ## 3. Matrice Détaillée des Tâches par Membre
 
-### 3.1. Nghomsi Feukouo Ravel *(Chef d'équipe — Project Management & Programmation)*
+### 3.1. Nghomsi Feukouo Ravel *(Chef d'équipe & **Lead Dev** — Architecture, Full-Stack & Project Management)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
 | Structurer le dépôt Git, les documents DOCX/PDF et la répartition d'équipe | Dépôt Git complet (2 sous-dossiers : Concours + Cameroun) | **05 déc. 2026** |
@@ -49,7 +49,7 @@
 | Enregistrer son intervention vidéo HD (15–20 s depuis le Vietnam) | Rush vidéo envoyé à l'équipe | **30 janv. 2027** |
 | Audit final de cohérence chiffrée avant mise en ligne sur Agorize | Feu vert analytique | **07 fév. 2027** |
 
-### 3.3. Meli William *(Lead Backend, Bases de données & Modèle Opérateur)*
+### 3.3. Meli William *(Backend, Bases de données & Modèle Opérateur)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
 | Valider le workflow terrain **tri aux points de collecte + modèle opérateur-recycleur (Camtel)** | Contribution validée dans les spécifications | **08 déc. 2026** |
@@ -58,7 +58,7 @@
 | Implémenter le simulateur USSD/SMS & jeu de données réalistes (Yaoundé + chantier BTP) | Environnement Backend démo stable | **22 janv. 2027** |
 | Enregistrer sa séquence voix/vidéo (modèle terrain & backend) + support technique démo | Rush vidéo + serveur démo 100 % disponible | **30 janv. 2027** |
 
-### 3.4. Oumou Tourab Aliyatou Rachid *(alias `Nadia~` — Lead Frontend, UI/UX & Graphic Design)*
+### 3.4. Oumou Tourab Aliyatou Rachid *(alias `Nadia~` — Frontend, UI/UX & Graphic Design)*
 | Tâche | Livrable attendu | Échéance |
 | :--- | :--- | :--- |
 | Concevoir les maquettes UI/UX des 3 écrans clés du MVP (Citoyen/Trieur, Back-office, Marketplace) | Maquettes validées | **15 déc. 2026** |

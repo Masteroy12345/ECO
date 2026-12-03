@@ -41,7 +41,7 @@ Dossier dédié à la mise en œuvre opérationnelle réelle du projet, **en com
 
 | Membre | Pays / Établissement | Pôle & Compétences principales |
 | :--- | :--- | :--- |
-| **Nghomsi Feukouo Ravel** *(Chef d'équipe / « The codex »)* | Cameroun — UY1 / Kernel Forge | Project Management, Architecture produit & Programmation |
+| **Nghomsi Feukouo Ravel** *(Chef d'équipe & **Lead Dev** / « The codex »)* | Cameroun — UY1 / Kernel Forge | Project Management, **Lead Dev (Full-Stack)** & Architecture produit/technique |
 | **Ngô Xuan Nam** | Vietnam — HCMUT (École de commerce) | Supply Chain Management, Reverse Logistics, Sustainability & Business Analytics |
 | **Meli William** *(ICT4D)* | Cameroun — UY1 / Kernel Forge | Backend, Bases de données, Mobile, Réseaux & Génie logiciel |
 | **Oumou Tourab Aliyatou Rachid** *(alias `Nadia~`)* | Cameroun — UY1 (École d'ingénieur) | Frontend, Graphic Design, UI/UX & Software Development (Flutter, React, Java, JS, HTML/CSS) |
