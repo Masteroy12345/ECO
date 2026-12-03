@@ -14,7 +14,8 @@
 | [`03-contributions-economie-emploi-villes-propres.md`](./03-contributions-economie-emploi-villes-propres.md) | Étude des contributions économiques, création d'emplois (collecteurs, trieurs, recycleurs), rentabilité opérateurs et appui aux initiatives « Villes Propres » des municipalités |
 | [`04-flux-operationnels-et-gouvernance-locale.md`](./04-flux-operationnels-et-gouvernance-locale.md) | Cartographie des flux matières terrain, coûts opérationnels (CAPEX/OPEX) et gouvernance locale (HYSACAM, CUY/CUD, communes, PME de recyclage, citoyens) |
 | [`05-plan-execution-equipe-cameroun.md`](./05-plan-execution-equipe-cameroun.md) | Plan d'exécution technique & sprints de l'équipe (Kernel Forge + 5 membres) pour passer du MVP au déploiement pilote à Yaoundé |
-| [`exports-docx/`](./exports-docx/) & [`exports-pdf/`](./exports-pdf/) | **Exports officiels Word (`.docx`) et PDF (`.pdf`)** de chacun des 5 documents Cameroun/Roadmap avec logo, visuels, tableaux stylisés et pagination |
+| [`06-cahier-des-charges-partenariat-hysacam.md`](./06-cahier-des-charges-partenariat-hysacam.md) | **Cahier des Charges Complet adressé à HYSACAM** : toutes les dépenses détaillées (système, matériel, travail équipe, cloud, EPI, formation), ROI par acteur, roadmap et mention EcoSkills Challenge 2027 |
+| [`exports-docx/`](./exports-docx/) & [`exports-pdf/`](./exports-pdf/) | **Exports officiels Word (`.docx`) et PDF (`.pdf`)** de chacun des 6 documents Cameroun/Roadmap/HYSACAM avec logo, visuels, tableaux stylisés et pagination |
 
 ---
 

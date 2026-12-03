@@ -144,6 +144,13 @@ DOCS_SPEC = [
         "visual": None,
         "visual_caption": None,
     },
+    {
+        "src": ROOT / "02-implementation-cameroun-roadmap" / "06-cahier-des-charges-partenariat-hysacam.md",
+        "folder": ROOT / "02-implementation-cameroun-roadmap",
+        "badge": "DOSSIER PARTENARIAT HYSACAM · CAHIER DES CHARGES, BUDGET COMPLET & ROADMAP",
+        "visual": ROOT / "assets" / "visuels" / "visuel_modele_economique_budget.jpg",
+        "visual_caption": "Proposition de partenariat HYSACAM — Budget clé en main, retour sur investissement et trajectoire d'évolution",
+    },
 ]
 
 
