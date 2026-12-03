@@ -57,14 +57,49 @@ Les données économiques et environnementales publiques confirment l'urgence d'
 
 ## 4. Budget Détaillé, Comparatif de Rentabilité & Besoins du Collectif
 
-### 4.1. Liste Complète des Dépenses du Pilote (12 Mois — 1 Arrondissement Yaoundé, 10 Points)
-| Poste budgétaire | Détail des éléments couverts | FCFA (XAF) | EUR (€) | Part |
-| :--- | :--- | :---: | :---: | :---: |
-| **Poste A — Création du système & Travail équipe** | Lead Dev & Architecture (`2,5 M`), Backend/API/BDD (`2,5 M`), Frontend/UI/UX (`2,0 M`), App Mobile (`2,2 M`), Intégrations USSD/MoMo/OM (`1,5 M`), QA/Sécurité/Loi 2024/017 (`0,8 M`) | **11 500 000** | **17 530 €** | 47,5 % |
-| **Poste B — Matériel informatique & Terrain** | 15 smartphones durcis agents (`1,5 M`), 10 balances digitales (`0,5 M`), 30 bacs de pré-tri + panneaux FR/EN (`1,8 M`), 30 kits EPI complets (`0,75 M`), 5 kits GPS cabines (`0,45 M`) | **5 000 000** | **7 620 €** | 20,7 % |
-| **Poste C — Cloud, Télécoms, Formation & Support An 1** | Hébergement cloud & SSL (`1,0 M`), crédits USSD/SMS & data agents (`1,2 M`), formation équipes HYSACAM/trieurs (`0,8 M`), campagne « Arrondissement Propre » (`1,2 M`), maintenance SLA An 1 (`1,3 M`) | **5 500 000** | **8 385 €** | 22,7 % |
-| **Poste D — Provision imprévus (10 %)** | Marge de sécurité technique et terrain | **2 200 000** | **3 355 €** | 9,1 % |
-| **TOTAL PILOTE CLÉ EN MAIN (12 MOIS)** | *Option « Pilote Logiciel Léger » hors bacs/EPI déjà détenus par HYSACAM : ~17 000 000 FCFA (~26 000 €)* | **24 200 000** | **36 890 €** | **100 %** |
+### 4.1. Liste Complète et Détaillée des Dépenses du Pilote (12 Mois — 1 Arrondissement Yaoundé, 10 Points)
+
+#### Poste A — Création du Système & Travail de l'Équipe d'Ingénierie
+| Rubrique | Prestations détaillées | FCFA (XAF) | EUR (€) |
+| :--- | :--- | :---: | :---: |
+| **A1. Direction Technique, Lead Dev & Architecture** | Architecture full-stack, sécurité, coordination Git/CI, intégration continue & recettes | 2 500 000 | 3 810 € |
+| **A2. Développement Backend, API & Base de données** | API REST, PostgreSQL/PostGIS, moteur d'optimisation tournées & logs MRV | 2 500 000 | 3 810 € |
+| **A3. Développement Frontend Web & Design UI/UX** | Maquettes ergonomiques, Back-office HYSACAM, portail Mairie & Marketplace | 2 000 000 | 3 050 € |
+| **A4. Développement Application Mobile Légère** | App Citoyen + App Agent Trieur/Collecteur (< 15 Mo, compression photo, sync) | 2 200 000 | 3 355 € |
+| **A5. Intégrations Télécoms & Paiements Locaux** | Passerelle USSD/SMS (MTN/Orange/Camtel) + API MTN MoMo / Orange Money + Escrow | 1 500 000 | 2 285 € |
+| **A6. Tests QA, Sécurité & Conformité Loi 2024/017** | Tests terrain 3G/4G & alertes temps réel, audit sécurité, documentation & manuels | 800 000 | 1 220 € |
+| **Sous-total Poste A (Système & Travail équipe)** | | **11 500 000** | **17 530 €** |
+
+#### Poste B — Matériel Informatique & Équipements Terrain (10 Points Pilotes)
+| Rubrique | Quantité & Spécifications | FCFA (XAF) | EUR (€) |
+| :--- | :--- | :---: | :---: |
+| **B1. Smartphones durcis Agents & Superviseurs** | 15 appareils Android 3G/4G durcis + coques renforcées + powerbanks | 1 500 000 | 2 285 € |
+| **B2. Balances portables digitales** | 10 balances électroniques robustes (100–150 kg) + kits d'étalonnage MRV | 500 000 | 760 € |
+| **B3. Bacs de pré-tri & signalétique bilingue** | 30 bacs compartimentés (Plastique, Métal, Carton/Verre) + panneaux FR/EN | 1 800 000 | 2 745 € |
+| **B4. Équipements de Protection Individuelle (EPI)** | 30 kits complets agents trieurs (gants anti-coupure, bottes, gilets, masques) | 750 000 | 1 145 € |
+| **B5. Kits GPS & supports cabines camions** | 5 kits de suivi kilométrique GPS pour camions affectés à l'arrondissement pilote | 450 000 | 685 € |
+| **Sous-total Poste B (Matériel & Terrain)** | | **5 000 000** | **7 620 €** |
+
+#### Poste C — Cloud, Télécoms, Formation, Sensibilisation & Support (An 1)
+| Rubrique | Détail sur 12 mois | FCFA (XAF) | EUR (€) |
+| :--- | :--- | :---: | :---: |
+| **C1. Hébergement Cloud, Sauvegardes & SSL** | Serveurs API/BDD haute disponibilité, stockage photos, monitoring (12 mois) | 1 000 000 | 1 525 € |
+| **C2. Crédits USSD/SMS & Forfaits Data Agents** | Crédits passerelle USSD/SMS citoyens + data mobile des 15 terminaux (12 mois) | 1 200 000 | 1 830 € |
+| **C3. Formation équipes HYSACAM & Agents Trieurs** | Ateliers pratiques terrain, prise en main app & consignes de tri/sécurité | 800 000 | 1 220 € |
+| **C4. Campagne citoyenne « Arrondissement Propre »** | Supports de proximité, affiches, écoles/commerces, lancement officiel | 1 200 000 | 1 830 € |
+| **C5. Maintenance évolutive & Support SLA (An 1)** | Support correctif, mises à jour sécurité & accompagnement mensuel MRV | 1 300 000 | 1 980 € |
+| **Sous-total Poste C (Exploitation & Support An 1)** | | **5 500 000** | **8 385 €** |
+
+#### Récapitulatif Général du Budget Pilote (12 Mois)
+| Synthèse Budgétaire | FCFA (XAF) | EUR (€) | Part |
+| :--- | :---: | :---: | :---: |
+| **Poste A — Création du système & Travail équipe** | 11 500 000 | 17 530 € | 47,5 % |
+| **Poste B — Matériel informatique & Équipements terrain** | 5 000 000 | 7 620 € | 20,7 % |
+| **Poste C — Cloud, USSD/SMS, Formation & Support An 1** | 5 500 000 | 8 385 € | 22,7 % |
+| **Poste D — Provision imprévus & contingence (10 %)** | 2 200 000 | 3 355 € | 9,1 % |
+| **TOTAL PILOTE CLÉ EN MAIN (12 MOIS)** | **24 200 000** | **36 890 €** | **100 %** |
+
+*(Option « Pilote Logiciel Léger » hors achat de bacs/EPI déjà détenus par HYSACAM : **~17 000 000 FCFA / ~26 000 €** ; coût récurrent de l'application dès l'An 2 : **3,5 à 5 M FCFA/an**.)*
 
 ### 4.2. Comparatif Financier Sourcé sur 1 An : Dépense Générale vs. Prise en Charge de l'App vs. Bénéfices de l'Entreprise
 

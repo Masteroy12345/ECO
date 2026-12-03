@@ -65,3 +65,48 @@ Ces modules se greffent sur la même infrastructure logicielle et renforcent le 
 2. **Modularité internationale :** Interface multilingue (FR/EN dès le MVP), multi-devises (FCFA, EUR, USD), connecteurs de paiement activables par pays.
 3. **Conformité données personnelles :** *Privacy-by-Design* compatible **RGPD (UE)** et **loi camerounaise n° 2024/017**.
 4. **Transparence concours Agorize :** Tous les chiffres d'impact présentés en Étape 1 (Idéation) sont explicitement qualifiés d'**objectifs cibles mesurables lors du pilote de 12 mois**, appuyés par des hypothèses vérifiables (voir [`03-supply-chain-reverse-logistics-et-impact.md`](./03-supply-chain-reverse-logistics-et-impact.md)). La démo est présentée honnêtement comme un **prototype démonstrateur (MVP)**.
+
+---
+
+## 5. Estimation Détaillée des Dépenses (Création du Système, Matériel, Travail Équipe & Exploitation An 1)
+
+*Cette section liste de façon exhaustive l'ensemble des dépenses nécessaires pour concevoir, développer, équiper et déployer le pilote complet (12 mois sur 1 arrondissement pilote de 10 points de collecte), en EUR (€) et en FCFA (XAF).*
+
+### 5.1. Poste A — Création du Système & Travail de l'Équipe d'Ingénierie
+| Rubrique | Prestations détaillées | EUR (€) | FCFA (XAF) |
+| :--- | :--- | :---: | :---: |
+| **A1. Direction Technique, Lead Dev & Architecture** | Architecture full-stack, sécurité, coordination Git/CI, intégration continue & recettes | 3 810 € | 2 500 000 |
+| **A2. Développement Backend, API & Base de données** | API REST, PostgreSQL/PostGIS, optimisation de tournées, moteur MRV & logs | 3 810 € | 2 500 000 |
+| **A3. Développement Frontend Web & Design UI/UX** | Maquettes ergonomiques, Back-office opérateur/mairie, interface Marketplace B2B/B2C | 3 050 € | 2 000 000 |
+| **A4. Développement Application Mobile Légère** | App Citoyen + App Agent Trieur/Collecteur (< 15 Mo, compression photo, sync résiliente) | 3 355 € | 2 200 000 |
+| **A5. Intégrations Télécoms & Paiements Universels** | Passerelle USSD/SMS + connecteurs MTN MoMo / Orange Money / Stripe-CB + Escrow | 2 285 € | 1 500 000 |
+| **A6. Tests QA, Sécurité & Conformité (RGPD / Loi 2024/017)** | Tests 3G & alertes temps réel, audit sécurité, documentation technique & manuels | 1 220 € | 800 000 |
+| **Sous-total Poste A (Système & Travail équipe)** | | **17 530 €** | **11 500 000** |
+
+### 5.2. Poste B — Matériel Informatique & Équipements Terrain (10 Points de Collecte)
+| Rubrique | Quantité & Spécifications | EUR (€) | FCFA (XAF) |
+| :--- | :--- | :---: | :---: |
+| **B1. Smartphones durcis Agents & Superviseurs** | 15 terminaux Android 3G/4G durcis + coques renforcées + batteries externes | 2 285 € | 1 500 000 |
+| **B2. Balances portables digitales** | 10 balances électroniques (100–150 kg) + kits d'étalonnage pour pesée MRV | 760 € | 500 000 |
+| **B3. Bacs de pré-tri & signalétique bilingue** | 30 bacs compartimentés (Plastique, Métal, Carton/Verre) + panneaux FR/EN | 2 745 € | 1 800 000 |
+| **B4. Équipements de Protection Individuelle (EPI)** | 30 kits complets agents trieurs (gants anti-coupure, bottes, gilets haute visibilité, masques) | 1 145 € | 750 000 |
+| **B5. Kits GPS & supports cabines camions** | 5 kits de suivi kilométrique GPS pour bennes affectées à la zone pilote | 685 € | 450 000 |
+| **Sous-total Poste B (Matériel & Terrain)** | | **7 620 €** | **5 000 000** |
+
+### 5.3. Poste C — Cloud, Télécoms, Formation, Sensibilisation & Maintenance (An 1)
+| Rubrique | Détail sur 12 mois | EUR (€) | FCFA (XAF) |
+| :--- | :--- | :---: | :---: |
+| **C1. Hébergement Cloud, Sauvegardes & SSL** | Serveurs API/BDD haute disponibilité, stockage photos, monitoring (12 mois) | 1 525 € | 1 000 000 |
+| **C2. Crédits USSD/SMS & Forfaits Data Agents** | Crédits passerelle USSD/SMS citoyens + data mobile des 15 terminaux agents (12 mois) | 1 830 € | 1 200 000 |
+| **C3. Formation équipes opérateurs & agents trieurs** | Ateliers pratiques terrain, prise en main app & consignes sécurité | 1 220 € | 800 000 |
+| **C4. Campagne citoyenne « Quartier Propre »** | Supports de proximité, affiches, écoles/commerces, lancement officiel | 1 830 € | 1 200 000 |
+| **C5. Maintenance évolutive & Support SLA (An 1)** | Support correctif, mises à jour sécurité & suivi mensuel des indicateurs MRV | 1 980 € | 1 300 000 |
+| **Sous-total Poste C (Exploitation & Support An 1)** | | **8 385 €** | **5 500 000** |
+
+### 5.4. Récapitulatif Général & Comparatif Annuel Entreprise
+- **Poste A (Système & Travail équipe) :** `17 530 €` (`11 500 000 FCFA` — 47,5 %)
+- **Poste B (Matériel & Terrain) :** `7 620 €` (`5 000 000 FCFA` — 20,7 %)
+- **Poste C (Cloud, USSD, Formation & Support An 1) :** `8 385 €` (`5 500 000 FCFA` — 22,7 %)
+- **Poste D (Provision imprévus 10 %) :** `3 355 €` (`2 200 000 FCFA` — 9,1 %)
+- **TOTAL PILOTE CLÉ EN MAIN (12 MOIS) :** **`36 890 €` (`24 200 000 FCFA`)** *(option logicielle légère hors bacs/EPI : ~`26 000 €` / `17 000 000 FCFA` ; coût récurrent An 2+ : ~`5 300 – 7 600 €/an` / `3,5 – 5 M FCFA/an`)*.
+- **Mise en perspective 1 an (opérateur type HYSACAM sur Yaoundé) :** face à une dépense générale annuelle de `~15 Mds FCFA/an` (`~22,9 M €`), la prise en charge complète du pilote ne représente que **`0,16 %`** (puis **`0,03 %`** dès l'An 2), pour un bénéfice combiné estimé (économies carburant/entretien + recettes recyclage) de **`25 à 43 M FCFA` dès l'An 1 sur 1 seul arrondissement** et **`> 570 M FCFA/an`** à l'échelle de Yaoundé dès l'An 2.
