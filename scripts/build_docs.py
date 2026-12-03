@@ -516,10 +516,15 @@ def build_docx(spec, blocks, out_path: Path):
     meta = doc.add_table(rows=5, cols=2)
     meta.alignment = WD_TABLE_ALIGNMENT.CENTER
     set_table_borders(meta)
+    porteur_txt = (
+        "Tout le collectif technologique Kernel Forge (UY1) & notre collaborateur vietnamien Ngô Xuan Nam (Supply Chain)"
+        if spec.get("hysacam_logo")
+        else "Collectif Kernel Forge (Université de Yaoundé I) & Équipe Internationale Éco-Responsable"
+    )
     meta_rows = [
         ("Référence & Version", spec["ref"]),
         ("Destinataire", spec["recipient"]),
-        ("Porteur du projet", "Collectif Kernel Forge (Université de Yaoundé I) & Équipe Internationale Éco-Responsable"),
+        ("Porteur du projet", porteur_txt),
         ("Direction Technique", "Nghomsi Feukouo Ravel — Chef d'équipe & Lead Dev"),
         ("Date & Statut", "Décembre 2026  ·  Document Officiel de Référence"),
     ]
@@ -910,10 +915,15 @@ def build_pdf(spec, blocks, out_path: Path):
         story.append(Spacer(1, 4.5 * cm))
 
     # Official Metadata Block
+    porteur_txt = (
+        "Tout le collectif technologique Kernel Forge (UY1) & notre collaborateur vietnamien Ngô Xuan Nam (Supply Chain)"
+        if spec.get("hysacam_logo")
+        else "Collectif Kernel Forge (UY1) & Équipe Internationale Éco-Responsable"
+    )
     meta_rows = [
         ("Référence & Version", spec["ref"]),
         ("Destinataire", spec["recipient"]),
-        ("Porteur du projet", "Collectif Kernel Forge (UY1) & Équipe Internationale Éco-Responsable"),
+        ("Porteur du projet", porteur_txt),
         ("Direction Technique", "Nghomsi Feukouo Ravel — Chef d'équipe & Lead Dev"),
         ("Date & Statut", "Décembre 2026  ·  Document Officiel de Référence"),
     ]

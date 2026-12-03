@@ -1,8 +1,8 @@
 # Cahier des Charges Complet & Proposition de Partenariat — Adressé à HYSACAM
 
 **Destinataire :** Direction Générale & Direction des Opérations — **HYSACAM (Hygiène et Salubrité du Cameroun)**  
-**Porteur du projet :** Collectif technologique **Kernel Forge** / Équipe Internationale **Éco-Responsable** *(Université de Yaoundé I, Cameroun · Ho Chi Minh City University of Technology, Vietnam)*  
-**Direction Technique & Coordination :** Nghomsi Feukouo Ravel *(Chef d'équipe & Lead Dev)*  
+**Porteur du projet :** Tout le collectif technologique **Kernel Forge** *(Université de Yaoundé I, Cameroun)* & notre collaborateur vietnamien **Ngô Xuan Nam** *(Supply Chain & Sustainability, Ho Chi Minh City University of Technology, Vietnam)*  
+**Direction Technique & Coordination :** Nghomsi Feukouo Ravel *(Chef d'équipe & Lead Dev — Kernel Forge)*  
 **Territoire pilote :** Yaoundé (1 arrondissement pilote, 12 mois) → Extension Yaoundé, Douala & Réseau National HYSACAM  
 **Référence Concours International :** Une version complète et internationale du projet **Éco-Responsable** est actuellement en cours de soumission au concours international **EcoSkills Challenge 2027 (Groupe Eiffage / Agorize — Catégorie Économie circulaire, ID `68322`)**, offrant au pilote HYSACAM une visibilité internationale, un mentorat industriel de haut niveau et un levier d'accès à des co-financements verts.
 
