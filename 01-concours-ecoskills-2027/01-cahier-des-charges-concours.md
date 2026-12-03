@@ -68,45 +68,37 @@ Ces modules se greffent sur la même infrastructure logicielle et renforcent le 
 
 ---
 
-## 5. Estimation Détaillée des Dépenses (Création du Système, Matériel, Travail Équipe & Exploitation An 1)
+## 5. Estimation Détaillée des Dépenses — Prototype Pilote An 1 (Yaoundé, ≤ 5 M FCFA) & Évolution 3 Ans
 
-*Cette section liste de façon exhaustive l'ensemble des dépenses nécessaires pour concevoir, développer, équiper et déployer le pilote complet (12 mois sur 1 arrondissement pilote de 10 points de collecte), en EUR (€) et en FCFA (XAF).*
+*Conçu pour un premier déploiement maîtrisé sur **1 arrondissement de Yaoundé** (faible volume d'utilisateurs au démarrage, **5 points de collecte pilotes**), le budget complet de l'An 1 reste volontairement **sous la barre des 5 millions FCFA (`4 800 000 FCFA` / `7 320 €`)**, avant de monter en puissance en An 2 et An 3 au rythme de l'adoption.*
 
-### 5.1. Poste A — Création du Système & Travail de l'Équipe d'Ingénierie
-| Rubrique | Prestations détaillées | EUR (€) | FCFA (XAF) |
+### 5.1. Poste A — Création du Prototype Logiciel & Forfait Ingénierie Équipe (Bloc Unique)
+| Rubrique | Prestations incluses (forfait global collectif) | EUR (€) | FCFA (XAF) |
 | :--- | :--- | :---: | :---: |
-| **A1. Direction Technique, Lead Dev & Architecture** | Architecture full-stack, sécurité, coordination Git/CI, intégration continue & recettes | 3 810 € | 2 500 000 |
-| **A2. Développement Backend, API & Base de données** | API REST, PostgreSQL/PostGIS, optimisation de tournées, moteur MRV & logs | 3 810 € | 2 500 000 |
-| **A3. Développement Frontend Web & Design UI/UX** | Maquettes ergonomiques, Back-office opérateur/mairie, interface Marketplace B2B/B2C | 3 050 € | 2 000 000 |
-| **A4. Développement Application Mobile Légère** | App Citoyen + App Agent Trieur/Collecteur (< 15 Mo, compression photo, sync résiliente) | 3 355 € | 2 200 000 |
-| **A5. Intégrations Télécoms & Paiements Universels** | Passerelle USSD/SMS + connecteurs MTN MoMo / Orange Money / Stripe-CB + Escrow | 2 285 € | 1 500 000 |
-| **A6. Tests QA, Sécurité & Conformité (RGPD / Loi 2024/017)** | Tests 3G & alertes temps réel, audit sécurité, documentation technique & manuels | 1 220 € | 800 000 |
-| **Sous-total Poste A (Système & Travail équipe)** | | **17 530 €** | **11 500 000** |
+| **A. Conception, Développement & Ingénierie Équipe** | Forfait global couvrant l'architecture full-stack, le Backend/API/BDD, le Frontend Web (Back-office & Marketplace), l'Application Mobile légère (< 15 Mo), les intégrations SMS/USSD & paiements (MoMo/OM/Stripe), les tests QA et la conformité (RGPD / Loi 2024/017) | **3 505 €** | **2 300 000** |
 
-### 5.2. Poste B — Matériel Informatique & Équipements Terrain (10 Points de Collecte)
+### 5.2. Poste B — Matériel Pilote Essentiel (5 Points de Collecte à Yaoundé)
 | Rubrique | Quantité & Spécifications | EUR (€) | FCFA (XAF) |
 | :--- | :--- | :---: | :---: |
-| **B1. Smartphones durcis Agents & Superviseurs** | 15 terminaux Android 3G/4G durcis + coques renforcées + batteries externes | 2 285 € | 1 500 000 |
-| **B2. Balances portables digitales** | 10 balances électroniques (100–150 kg) + kits d'étalonnage pour pesée MRV | 760 € | 500 000 |
-| **B3. Bacs de pré-tri & signalétique bilingue** | 30 bacs compartimentés (Plastique, Métal, Carton/Verre) + panneaux FR/EN | 2 745 € | 1 800 000 |
-| **B4. Équipements de Protection Individuelle (EPI)** | 30 kits complets agents trieurs (gants anti-coupure, bottes, gilets haute visibilité, masques) | 1 145 € | 750 000 |
-| **B5. Kits GPS & supports cabines camions** | 5 kits de suivi kilométrique GPS pour bennes affectées à la zone pilote | 685 € | 450 000 |
-| **Sous-total Poste B (Matériel & Terrain)** | | **7 620 €** | **5 000 000** |
+| **B1. Smartphones Android Agents** | 5 terminaux Android 3G/4G pour les 5 points pilotes (suivi GPS & saisie des lots) | 495 € | 325 000 |
+| **B2. Balances portables digitales** | 5 balances électroniques (100–150 kg) pour la pesée MRV des matières triées | 265 € | 175 000 |
+| **B3. Équipements de Protection Individuelle (EPI)** | 10 kits complets agents trieurs (gants anti-coupure, bottes, gilets haute visibilité, masques) | 305 € | 200 000 |
+| **B4. Bacs / Sacs de pré-tri & signalétique** | 10 bacs/sacs renforcés de pré-tri + panneaux bilingues FR/EN sur les 5 points pilotes | 690 € | 450 000 |
+| **Sous-total Poste B (Matériel & Terrain)** | | **1 755 €** | **1 150 000** |
 
-### 5.3. Poste C — Cloud, Télécoms, Formation, Sensibilisation & Maintenance (An 1)
+### 5.3. Poste C — Cloud, Télécoms, Formation & Maintenance (An 1 — Faible Charge Démarrage)
 | Rubrique | Détail sur 12 mois | EUR (€) | FCFA (XAF) |
 | :--- | :--- | :---: | :---: |
-| **C1. Hébergement Cloud, Sauvegardes & SSL** | Serveurs API/BDD haute disponibilité, stockage photos, monitoring (12 mois) | 1 525 € | 1 000 000 |
-| **C2. Crédits USSD/SMS & Forfaits Data Agents** | Crédits passerelle USSD/SMS citoyens + data mobile des 15 terminaux agents (12 mois) | 1 830 € | 1 200 000 |
-| **C3. Formation équipes opérateurs & agents trieurs** | Ateliers pratiques terrain, prise en main app & consignes sécurité | 1 220 € | 800 000 |
-| **C4. Campagne citoyenne « Quartier Propre »** | Supports de proximité, affiches, écoles/commerces, lancement officiel | 1 830 € | 1 200 000 |
-| **C5. Maintenance évolutive & Support SLA (An 1)** | Support correctif, mises à jour sécurité & suivi mensuel des indicateurs MRV | 1 980 € | 1 300 000 |
-| **Sous-total Poste C (Exploitation & Support An 1)** | | **8 385 €** | **5 500 000** |
+| **C1. Hébergement Cloud léger, Domaine & SSL** | Serveur VPS / Render / Supabase adapté à la charge de démarrage + sauvegardes (12 mois) | 305 € | 200 000 |
+| **C2. Crédits SMS/USSD & Data Agents** | Crédits passerelle SMS/USSD citoyens + forfaits data des 5 terminaux agents (12 mois) | 460 € | 300 000 |
+| **C3. Formation & Sensibilisation quartier** | Formation superviseurs & agents trieurs + supports/flyers de lancement sur l'arrondissement | 380 € | 250 000 |
+| **C4. Maintenance corrective & suivi MRV (An 1)** | Support technique et reporting mensuel des indicateurs pilotes (12 mois) | 305 € | 200 000 |
+| **Sous-total Poste C (Exploitation An 1)** | | **1 450 €** | **950 000** |
 
-### 5.4. Récapitulatif Général & Comparatif Annuel Entreprise
-- **Poste A (Système & Travail équipe) :** `17 530 €` (`11 500 000 FCFA` — 47,5 %)
-- **Poste B (Matériel & Terrain) :** `7 620 €` (`5 000 000 FCFA` — 20,7 %)
-- **Poste C (Cloud, USSD, Formation & Support An 1) :** `8 385 €` (`5 500 000 FCFA` — 22,7 %)
-- **Poste D (Provision imprévus 10 %) :** `3 355 €` (`2 200 000 FCFA` — 9,1 %)
-- **TOTAL PILOTE CLÉ EN MAIN (12 MOIS) :** **`36 890 €` (`24 200 000 FCFA`)** *(option logicielle légère hors bacs/EPI : ~`26 000 €` / `17 000 000 FCFA` ; coût récurrent An 2+ : ~`5 300 – 7 600 €/an` / `3,5 – 5 M FCFA/an`)*.
-- **Mise en perspective 1 an (opérateur type HYSACAM sur Yaoundé) :** face à une dépense générale annuelle de `~15 Mds FCFA/an` (`~22,9 M €`), la prise en charge complète du pilote ne représente que **`0,16 %`** (puis **`0,03 %`** dès l'An 2), pour un bénéfice combiné estimé (économies carburant/entretien + recettes recyclage) de **`25 à 43 M FCFA` dès l'An 1 sur 1 seul arrondissement** et **`> 570 M FCFA/an`** à l'échelle de Yaoundé dès l'An 2.
+### 5.4. Récapitulatif Général (An 1) & Trajectoire Financière sur 3 Ans
+- **Poste A — Forfait Création du Prototype & Ingénierie Équipe (bloc unique) :** `3 505 €` (`2 300 000 FCFA` — 47,9 %)
+- **Poste B — Matériel Pilote Essentiel (5 points) :** `1 755 €` (`1 150 000 FCFA` — 24,0 %)
+- **Poste C — Cloud, SMS/USSD, Formation & Maintenance An 1 :** `1 450 €` (`950 000 FCFA` — 19,8 %)
+- **Poste D — Provision imprévus (~8,3 %) :** `610 €` (`400 000 FCFA` — 8,3 %)
+- **TOTAL PROTOTYPE PILOTE AN 1 (YAOUNDÉ) :** **`7 320 €` (`4 800 000 FCFA`)** — *soit **`0,032 %`** seulement de la dépense annuelle de Yaoundé (`~15 Mds FCFA/an`), amorti en **3 à 6 mois** dès les premiers volumes recyclés et économies carburant (`25 à 43 M FCFA` de bénéfices combinés estimés sur l'An 1).*
+- **Évolution An 2 & An 3 :** **An 2** (`15 à 25 M FCFA` / `23–38 k€` pour l'extension aux 7 arrondissements de Yaoundé + Douala, serveurs haute charge & 50+ points, co-financée par les recettes An 1) → **An 3** (autofinancement par le SaaS B2G/B2B, commissions Marketplace et crédits carbone MRV sur le Cameroun, l'Afrique et l'international).

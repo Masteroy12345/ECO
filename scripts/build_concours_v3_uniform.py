@@ -478,38 +478,38 @@ def main():
     )
 
     # =========================================================================
-    # SLIDE 09 — C/ LE COÛT DU PROJET : BUDGET PILOTE AN 1 & TRAJECTOIRE 3 ANS
+    # SLIDE 09 — C/ LE COÛT DU PROJET : BUDGET PROTOTYPE AN 1 (≤ 5 M FCFA) & 3 ANS
     # =========================================================================
     s9 = prs.slides.add_slide(blank)
     add_slide_chrome(
-        s9, "C / LE COÛT DU PROJET — DÉVELOPPEMENT, DÉPLOIEMENT & 3 ANS",
-        "Budget Détaillé du Pilote (An 1) & Évolution Financière sur 1, 2 et 3 Ans",
-        "Coûts transparents de développement, matériel terrain, exploitation et commercialisation (FCFA & EUR)",
+        s9, "C / LE COÛT DU PROJET — PROTOTYPE AN 1 & TRAJECTOIRE 3 ANS",
+        "Un Prototype Pilote Yaoundé Maîtrisé (4,8 M FCFA / 7 320 €) & Passage à l'Échelle sur 3 Ans",
+        "Budget lean de démarrage (forfait équipe en bloc unique) avant montée en charge financée par les résultats",
         9,
     )
     add_table(
         s9, 0.35, 1.04, 9.30, 2.38,
-        ["Poste budgétaire (Pilote An 1 — 1 Arrondissement)", "Contenu détaillé", "EUR (€)", "FCFA (XAF)", "Part"],
+        ["Poste budgétaire (Prototype Pilote An 1 — Yaoundé, 5 points)", "Contenu", "EUR (€)", "FCFA (XAF)", "Part"],
         [
-            ["A. Développement & Ingénierie équipe", "Lead Dev, Backend/API, Frontend/UI, Mobile, USSD/MoMo, QA & Conformité", "17 530 €", "11 500 000", "47,5 %"],
-            ["B. Matériel informatique & Terrain", "15 smartphones durcis, 10 balances, 30 bacs FR/EN, 30 kits EPI, 5 GPS", "7 620 €", "5 000 000", "20,7 %"],
-            ["C. Cloud, USSD, Formation & Support An 1", "Serveurs/SSL, crédits USSD/data, formation, campagne « Ville Propre », SLA", "8 385 €", "5 500 000", "22,7 %"],
-            ["D. Provision imprévus (10 %)", "Marge de sécurité technique et opérationnelle", "3 355 €", "2 200 000", "9,1 %"],
-            ["TOTAL PILOTE CLÉ EN MAIN (AN 1)", "Option logicielle légère (hors bacs/EPI opérateur) : ~26 000 € (~17 M FCFA)", "36 890 €", "24 200 000", "100 %"],
+            ["A. Création Prototype & Ingénierie Équipe (bloc unique)", "Forfait global : Architecture, Backend/API, Web, Mobile <15Mo, SMS/USSD, MoMo/OM & QA", "3 505 €", "2 300 000", "47,9 %"],
+            ["B. Matériel Pilote Essentiel (5 points)", "5 smartphones agents, 5 balances digitales, 10 kits EPI, 10 bacs/sacs pré-tri FR/EN", "1 755 €", "1 150 000", "24,0 %"],
+            ["C. Cloud léger, SMS/USSD, Formation & Support An 1", "VPS/SSL 12 mois, crédits SMS/data, formation HYSACAM/trieurs, maintenance MRV", "1 450 €", "950 000", "19,8 %"],
+            ["D. Provision imprévus (~8,3 %)", "Marge de sécurité technique et déploiement terrain", "610 €", "400 000", "8,3 %"],
+            ["TOTAL PROTOTYPE PILOTE AN 1 (≤ 5 M FCFA)", "Soit seulement 0,032 % de la dépense annuelle Yaoundé (~15 Mds FCFA)", "7 320 €", "4 800 000", "100 %"],
         ],
-        col_widths=[2.45, 3.70, 1.10, 1.25, 0.80], font_size=7.9,
+        col_widths=[2.55, 3.65, 1.05, 1.25, 0.80], font_size=7.9,
     )
-    add_card(s9, 0.35, 3.56, 2.96, 1.58, "AN 1 (2027–2028) · PILOTE", [
-        "Coût : 36,9 k€ (co-financé concours, AFD, GIZ, FEICOM, opérateur).",
-        "Flux matières : 15–27 k€ (10–18 M FCFA) · 50 t valorisées.",
+    add_card(s9, 0.35, 3.56, 2.96, 1.58, "AN 1 (2027) · PROTOTYPE YAOUNDÉ", [
+        "Coût lean : 4,8 M FCFA (7 320 €) sur 1 arrondissement (5 points).",
+        "Flux matières : 10–18 M FCFA · Bénéfice total opérateur : 25–43 M.",
     ], header_color=C_TEAL, bg_color=C_WHITE, font_size=8.6)
-    add_card(s9, 3.52, 3.56, 2.96, 1.58, "AN 2 (2028–2029) · SCALE CAMEROUN", [
-        "Déploiement Yaoundé (7 arr.) + Douala : commercialisation SaaS B2G/B2B.",
-        "Flux circulaires : 180–305 k€ (120–200 M FCFA) · 600–1 000 t.",
+    add_card(s9, 3.52, 3.56, 2.96, 1.58, "AN 2 (2028) · SCALE CAMEROUN", [
+        "Budget scale : 15–25 M FCFA (7 arr. Yaoundé + Douala, 50+ points).",
+        "Co-financé par les résultats An 1 · Flux recyclage : 120–200 M FCFA.",
     ], header_color=C_SECOND, bg_color=C_MINT, font_size=8.6)
     add_card(s9, 6.69, 3.56, 2.96, 1.58, "AN 3 (2029–2030) · AFRIQUE & MONDE", [
-        "Franchise SaaS CEMAC/Afrique + marque blanche BTP Europe/Vietnam.",
-        "Flux circulaires : 760 k€–1,2 M€ (500–800 M FCFA) + crédits CO2.",
+        "Autofinancement SaaS B2G/B2B + Marketplace + marque blanche BTP.",
+        "Flux circulaires : 500–800 M FCFA (760 k€–1,2 M€) + crédits CO2.",
     ], header_color=C_PRIMARY, bg_color=C_WHITE, font_size=8.6)
 
     # =========================================================================
@@ -519,19 +519,19 @@ def main():
     add_slide_chrome(
         s10, "C / MODÈLE ÉCONOMIQUE — BÉNÉFICE ENTREPRISE SUR 1 AN",
         "Prise en Charge de l'App vs. Revenus & Dépense Générale Annuelle (Preuve ROI)",
-        "Comparatif sur 1 an : 0,16 % de la dépense générale investie pour un retour net positif dès l'An 1",
+        "Comparatif sur 1 an : 0,032 % de la dépense générale investie pour un retour net en 3 à 6 mois",
         10,
     )
     add_kpi(s10, 0.35, 1.02, 2.22, 0.96, "15 Mds FCFA", "Dépense générale / an", "Yaoundé (EcoMatin / DG HYSACAM)", C_RED, C_RED_BG)
-    add_kpi(s10, 2.71, 1.02, 2.22, 0.96, "24,2 M (0,16%)", "Prise en charge App An 1", "Puis ~0,03 %/an dès An 2", C_TEAL, C_WHITE)
-    add_kpi(s10, 5.07, 1.02, 2.22, 0.96, "25 – 43 M", "Bénéfice An 1 (1 arr.)", "Économies km + Recyclage 50 t", C_SECOND, C_MINT)
+    add_kpi(s10, 2.71, 1.02, 2.22, 0.96, "4,8 M (0,032%)", "Prototype Pilote An 1", "Puis ~2–4 M/an SaaS dès An 2", C_TEAL, C_WHITE)
+    add_kpi(s10, 5.07, 1.02, 2.22, 0.96, "25 – 43 M", "Bénéfice An 1 (1 arr.)", "Amorti en 3–6 mois (km + 50 t)", C_SECOND, C_MINT)
     add_kpi(s10, 7.43, 1.02, 2.22, 0.96, "> 570 M / an", "Bénéfice An 2 (Yaoundé)", "Économies flotte + 120–200 M rec.", C_PRIMARY, C_MINT)
 
     add_table(
         s10, 0.35, 2.12, 9.30, 2.28,
         ["Acteur de la chaîne", "Comment il gagne de l'argent (ou réduit ses coûts)", "Impact économique & durabilité"],
         [
-            ["Opérateur (ex. HYSACAM)", "Prise en charge App = 0,16 % des dépenses · Gain : -25 % km/carburant + vente matières (modèle Camtel)", "App amortie dès An 1 · Moins dépendant des arriérés"],
+            ["Opérateur (ex. HYSACAM)", "Prototype An 1 = 0,032 % des dépenses · Gain : -25 % km/carburant + vente matières (Camtel)", "Amorti en 3–6 mois · Moins dépendant des arriérés"],
             ["Agents Trieurs & Valoris.", "Salaire fixe formel + prime variable au kg trié et pesé", "Sortie de l'informel · 30–60 emplois directs An 1"],
             ["Citoyens & Ménages", "Éco-crédits convertibles + vente directe B2C (Mobile Money / CB)", "Ancre le tri & la participation citoyenne"],
             ["Recycleurs & Entreprises BTP", "Matières propres locales moins chères + revente surplus chantiers", "Hausse marges industrielles & baisse coûts décharge"],
@@ -540,7 +540,7 @@ def main():
         col_widths=[1.95, 4.65, 2.70], font_size=7.8,
     )
     add_card(s10, 0.35, 4.48, 9.30, 0.68, "BILAN ENTREPRISE SUR 1 AN", [
-        "Investissement App (24,2 M FCFA) < Bénéfice combiné An 1 sur 1 seul arrondissement (15–25 M économies carburant/entretien + 10–18 M recyclage = 25–43 M FCFA). Acteurs de validation : HYSACAM, NAMé, SABC, ALUCAM, PROMETAL, Eiffage.",
+        "Investissement Prototype An 1 (4,8 M FCFA) << Bénéfice combiné An 1 sur 1 seul arrondissement (15–25 M économies carburant/entretien + 10–18 M recyclage = 25–43 M FCFA). Acteurs de validation : HYSACAM, NAMé, SABC, ALUCAM, PROMETAL, Eiffage.",
     ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.4)
 
     # =========================================================================

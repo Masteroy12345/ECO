@@ -22,7 +22,7 @@ Les données économiques et environnementales publiques confirment l'urgence d'
 | **Taux officiel de recyclage formel** | **< 4 % à 5 %** (> 80 % finissent en décharge / saturation de **Nkolfoulou**) | *ONU-Habitat / Banque Mondiale* |
 | **Accès mobile & Internet Cameroun (2024–2025)** | **87,5 %** pénétration mobile · **41,9 %** Internet (12,4 M internautes) · **> 90 %** couverture 3G | *DataReportal Cameroun 2025* |
 
-> **Mise en perspective financière immédiate :** L'investissement complet du pilote **Éco-Responsable** (`24,2 millions de FCFA` clé en main) représente **seulement 0,16 % du budget annuel nécessaire pour Yaoundé (`15 milliards FCFA`)**. En créant des **recettes privées directes issues du recyclage**, il réduit la vulnérabilité de HYSACAM face aux retards de paiement publics (`7,7 à 13 Mds FCFA` d'arriérés) et finance durablement l'entretien de la flotte ainsi que de nouveaux emplois.
+> **Mise en perspective financière immédiate :** L'investissement complet du **prototype pilote An 1 à Yaoundé** (`4 800 000 FCFA` clé en main — sous la barre des 5 millions FCFA) représente **seulement 0,032 % du budget annuel nécessaire pour Yaoundé (`15 milliards FCFA`)**. En créant des **recettes privées directes issues du recyclage**, il réduit la vulnérabilité de HYSACAM face aux retards de paiement publics (`7,7 à 13 Mds FCFA` d'arriérés) et finance durablement l'entretien de la flotte ainsi que de nouveaux emplois.
 
 ---
 
@@ -57,64 +57,58 @@ Les données économiques et environnementales publiques confirment l'urgence d'
 
 ## 4. Budget Détaillé, Comparatif de Rentabilité & Besoins du Collectif
 
-### 4.1. Liste Complète et Détaillée des Dépenses du Pilote (12 Mois — 1 Arrondissement Yaoundé, 10 Points)
+### 4.1. Liste Complète et Détaillée des Dépenses — Prototype Pilote An 1 (Yaoundé, 1 Arrondissement, 5 Points — ≤ 5 M FCFA)
 
-#### Poste A — Création du Système & Travail de l'Équipe d'Ingénierie
-| Rubrique | Prestations détaillées | FCFA (XAF) | EUR (€) |
+*Calibré pour un démarrage pragmatique et à risque minimal sur **1 seul arrondissement de Yaoundé** (faible charge utilisateurs au lancement), le budget global An 1 est maintenu à **`4 800 000 FCFA` (`7 320 €`)** :*
+
+#### Poste A — Création du Prototype Logiciel & Forfait Ingénierie Équipe (Bloc Unique)
+| Rubrique | Prestations incluses (forfait global collectif Kernel Forge) | FCFA (XAF) | EUR (€) |
 | :--- | :--- | :---: | :---: |
-| **A1. Direction Technique, Lead Dev & Architecture** | Architecture full-stack, sécurité, coordination Git/CI, intégration continue & recettes | 2 500 000 | 3 810 € |
-| **A2. Développement Backend, API & Base de données** | API REST, PostgreSQL/PostGIS, moteur d'optimisation tournées & logs MRV | 2 500 000 | 3 810 € |
-| **A3. Développement Frontend Web & Design UI/UX** | Maquettes ergonomiques, Back-office HYSACAM, portail Mairie & Marketplace | 2 000 000 | 3 050 € |
-| **A4. Développement Application Mobile Légère** | App Citoyen + App Agent Trieur/Collecteur (< 15 Mo, compression photo, sync) | 2 200 000 | 3 355 € |
-| **A5. Intégrations Télécoms & Paiements Locaux** | Passerelle USSD/SMS (MTN/Orange/Camtel) + API MTN MoMo / Orange Money + Escrow | 1 500 000 | 2 285 € |
-| **A6. Tests QA, Sécurité & Conformité Loi 2024/017** | Tests terrain 3G/4G & alertes temps réel, audit sécurité, documentation & manuels | 800 000 | 1 220 € |
-| **Sous-total Poste A (Système & Travail équipe)** | | **11 500 000** | **17 530 €** |
+| **A. Conception, Développement & Ingénierie Équipe** | Forfait global unique couvrant l'architecture full-stack, le Backend/API/BDD, le Back-office Web HYSACAM & Marketplace, l'Application Mobile légère (< 15 Mo), les intégrations SMS/USSD & MTN MoMo / Orange Money, les tests QA et la conformité Loi n° 2024/017 | **2 300 000** | **3 505 €** |
 
-#### Poste B — Matériel Informatique & Équipements Terrain (10 Points Pilotes)
+#### Poste B — Matériel Pilote Essentiel (5 Points de Collecte à Yaoundé)
 | Rubrique | Quantité & Spécifications | FCFA (XAF) | EUR (€) |
 | :--- | :--- | :---: | :---: |
-| **B1. Smartphones durcis Agents & Superviseurs** | 15 appareils Android 3G/4G durcis + coques renforcées + powerbanks | 1 500 000 | 2 285 € |
-| **B2. Balances portables digitales** | 10 balances électroniques robustes (100–150 kg) + kits d'étalonnage MRV | 500 000 | 760 € |
-| **B3. Bacs de pré-tri & signalétique bilingue** | 30 bacs compartimentés (Plastique, Métal, Carton/Verre) + panneaux FR/EN | 1 800 000 | 2 745 € |
-| **B4. Équipements de Protection Individuelle (EPI)** | 30 kits complets agents trieurs (gants anti-coupure, bottes, gilets, masques) | 750 000 | 1 145 € |
-| **B5. Kits GPS & supports cabines camions** | 5 kits de suivi kilométrique GPS pour camions affectés à l'arrondissement pilote | 450 000 | 685 € |
-| **Sous-total Poste B (Matériel & Terrain)** | | **5 000 000** | **7 620 €** |
+| **B1. Smartphones Android Agents** | 5 terminaux Android 3G/4G pour les 5 points pilotes (GPS intégré + saisie lots) | 325 000 | 495 € |
+| **B2. Balances portables digitales** | 5 balances électroniques (100–150 kg) pour la pesée MRV des matières triées | 175 000 | 265 € |
+| **B3. Équipements de Protection Individuelle (EPI)** | 10 kits complets agents trieurs (gants anti-coupure, bottes, gilets haute visibilité, masques) | 200 000 | 305 € |
+| **B4. Bacs / Sacs de pré-tri & signalétique** | 10 bacs/sacs renforcés de pré-tri + panneaux bilingues FR/EN sur les 5 points pilotes | 450 000 | 690 € |
+| **Sous-total Poste B (Matériel & Terrain)** | *(Bennes HYSACAM existantes utilisées sans boîtier GPS supplémentaire au démarrage)* | **1 150 000** | **1 755 €** |
 
-#### Poste C — Cloud, Télécoms, Formation, Sensibilisation & Support (An 1)
+#### Poste C — Cloud, Télécoms, Formation & Support (An 1 — Faible Charge Démarrage)
 | Rubrique | Détail sur 12 mois | FCFA (XAF) | EUR (€) |
 | :--- | :--- | :---: | :---: |
-| **C1. Hébergement Cloud, Sauvegardes & SSL** | Serveurs API/BDD haute disponibilité, stockage photos, monitoring (12 mois) | 1 000 000 | 1 525 € |
-| **C2. Crédits USSD/SMS & Forfaits Data Agents** | Crédits passerelle USSD/SMS citoyens + data mobile des 15 terminaux (12 mois) | 1 200 000 | 1 830 € |
-| **C3. Formation équipes HYSACAM & Agents Trieurs** | Ateliers pratiques terrain, prise en main app & consignes de tri/sécurité | 800 000 | 1 220 € |
-| **C4. Campagne citoyenne « Arrondissement Propre »** | Supports de proximité, affiches, écoles/commerces, lancement officiel | 1 200 000 | 1 830 € |
-| **C5. Maintenance évolutive & Support SLA (An 1)** | Support correctif, mises à jour sécurité & accompagnement mensuel MRV | 1 300 000 | 1 980 € |
-| **Sous-total Poste C (Exploitation & Support An 1)** | | **5 500 000** | **8 385 €** |
+| **C1. Hébergement Cloud léger, Domaine & SSL** | Serveur VPS / Render / Supabase adapté au trafic initial + sauvegardes (12 mois) | 200 000 | 305 € |
+| **C2. Crédits SMS/USSD & Forfaits Data Agents** | Crédits passerelle SMS/USSD citoyens + data mobile des 5 terminaux agents (12 mois) | 300 000 | 460 € |
+| **C3. Formation équipes & Sensibilisation quartier** | Ateliers superviseurs HYSACAM / agents trieurs + flyers de proximité | 250 000 | 380 € |
+| **C4. Maintenance corrective & suivi MRV (An 1)** | Support technique et reporting mensuel des indicateurs pilotes (12 mois) | 200 000 | 305 € |
+| **Sous-total Poste C (Exploitation & Support An 1)** | | **950 000** | **1 450 €** |
 
-#### Récapitulatif Général du Budget Pilote (12 Mois)
-| Synthèse Budgétaire | FCFA (XAF) | EUR (€) | Part |
+#### Récapitulatif Général du Budget Prototype Pilote An 1 (Yaoundé)
+| Synthèse Budgétaire (An 1) | FCFA (XAF) | EUR (€) | Part |
 | :--- | :---: | :---: | :---: |
-| **Poste A — Création du système & Travail équipe** | 11 500 000 | 17 530 € | 47,5 % |
-| **Poste B — Matériel informatique & Équipements terrain** | 5 000 000 | 7 620 € | 20,7 % |
-| **Poste C — Cloud, USSD/SMS, Formation & Support An 1** | 5 500 000 | 8 385 € | 22,7 % |
-| **Poste D — Provision imprévus & contingence (10 %)** | 2 200 000 | 3 355 € | 9,1 % |
-| **TOTAL PILOTE CLÉ EN MAIN (12 MOIS)** | **24 200 000** | **36 890 €** | **100 %** |
+| **Poste A — Forfait Création du Prototype & Ingénierie Équipe (bloc unique)** | 2 300 000 | 3 505 € | 47,9 % |
+| **Poste B — Matériel Pilote Essentiel (5 points Yaoundé)** | 1 150 000 | 1 755 € | 24,0 % |
+| **Poste C — Cloud, SMS/USSD, Formation & Maintenance An 1** | 950 000 | 1 450 € | 19,8 % |
+| **Poste D — Provision imprévus (~8,3 %)** | 400 000 | 610 € | 8,3 % |
+| **TOTAL PROTOTYPE PILOTE AN 1 (YAOUNDÉ)** | **4 800 000** | **7 320 €** | **100 %** |
 
-*(Option « Pilote Logiciel Léger » hors achat de bacs/EPI déjà détenus par HYSACAM : **~17 000 000 FCFA / ~26 000 €** ; coût récurrent de l'application dès l'An 2 : **3,5 à 5 M FCFA/an**.)*
+*(Montée en charge An 2 — extension aux 7 arrondissements de Yaoundé + Douala, serveurs haute charge & 50+ points : budget estimé `15 à 25 M FCFA`, co-financé par les recettes du recyclage An 1 + bailleurs ; coût récurrent SaaS/Cloud seul dès An 2 : `2 à 4 M FCFA/an`.)*
 
 ### 4.2. Comparatif Financier Sourcé sur 1 An : Dépense Générale vs. Prise en Charge de l'App vs. Bénéfices de l'Entreprise
 
-Pour apprécier concrètement ce que **HYSACAM** gagne sur **1 an**, voici la comparaison directe entre la **dépense générale annuelle de l'entreprise**, le **coût de prise en charge de l'application** et les **économies + revenus générés** :
+Pour apprécier concrètement ce que **HYSACAM** gagne sur **1 an**, voici la comparaison directe entre la **dépense générale annuelle de l'entreprise**, le **coût de prise en charge du prototype An 1** et les **économies + revenus générés** :
 
 | Indicateur sur 1 An (Base Yaoundé — FCFA & EUR) | Montant estimé | Part de la dépense générale annuelle |
 | :--- | :---: | :---: |
 | **1. Dépense générale annuelle de l'entreprise (Yaoundé seule)** *(source : DG HYSACAM / EcoMatin)* | **~15 000 000 000 FCFA** *(~22,9 M €)* | **100 %** *(référence)* |
-| **2. Coût de prise en charge complète de l'app + pilote (An 1)** *(option légère : ~17 M FCFA)* | **24 200 000 FCFA** *(36 890 €)* | **0,16 %** *(moins de 2 millièmes !)* |
-| **3. Coût récurrent de l'app dès l'An 2 (SaaS, Cloud, USSD, Support)** | **~3 500 000 – 5 000 000 FCFA / an** | **0,03 %** *(négligeable)* |
+| **2. Coût de prise en charge complète du prototype An 1 (Yaoundé)** | **4 800 000 FCFA** *(7 320 €)* | **0,032 %** *(moins de 0,4 millième !)* |
+| **3. Coût récurrent SaaS / Cloud / USSD dès l'An 2** | **~2 000 000 – 4 000 000 FCFA / an** | **~0,02 %** *(négligeable)* |
 | **4. Économies carburant & entretien générées (-25 % km)** | **15 – 25 M FCFA** *(pilote 1 arr.)* → **450 – 750 M FCFA/an** *(échelle Yaoundé)* | **+3 % à +5 %** d'économies globales |
 | **5. Nouveaux revenus directs issus du recyclage (Modèle « Camtel »)** | **10 – 18 M FCFA** *(An 1, 50 t)* → **120 – 200 M FCFA/an** *(An 2, 600 t)* → **500 – 800 M** *(An 3)* | **Nouveau centre de profit privé** |
-| **6. BÉNÉFICE TOTAL ENTREPRISE (Économies + Recettes Recyclage)** | **An 1 (1 arr.) : 25 – 43 M FCFA** *(couvre déjà l'app dès l'An 1 !)* · **An 2 (Yaoundé) : > 570 M FCFA/an** | **ROI dès 12 mois** *(pilote amorti)* |
+| **6. BÉNÉFICE TOTAL ENTREPRISE (Économies + Recettes Recyclage)** | **An 1 (1 arr.) : 25 – 43 M FCFA** *(amorti en 3 à 6 mois !)* · **An 2 (Yaoundé) : > 570 M FCFA/an** | **ROI en 3 à 6 mois** |
 
-> **Conclusion financière directe pour la Direction Générale :** La prise en charge complète de l'application ne représente que **0,16 %** de la dépense générale annuelle de Yaoundé (puis **0,03 %** dès l'An 2), tandis que les **économies carburant/entretien + recettes du recyclage** génèrent déjà **25 à 43 millions FCFA dès l'An 1 sur un seul arrondissement** — couvrant intégralement le coût de l'application dès la première année et dégageant ensuite plusieurs centaines de millions de FCFA de marge annuelle à l'échelle de la ville.
+> **Conclusion financière directe pour la Direction Générale :** La prise en charge complète du prototype An 1 ne représente que **`4,8 millions FCFA` (`0,032 %` de la dépense générale annuelle de Yaoundé)**, tandis que les **économies carburant/entretien + recettes du recyclage** génèrent déjà **25 à 43 millions FCFA dès l'An 1 sur un seul arrondissement** — soit un **retour sur investissement en 3 à 6 mois** à risque financier quasi nul.
 
 *Ordres de grandeur indicatifs des prix de revente locaux (Cameroun) : plastique PET/PEHD `150–450 FCFA/kg`, aluminium `400–800 FCFA/kg`, ferraille `100–200 FCFA/kg`, carton `50–100 FCFA/kg`.*
 
@@ -122,7 +116,7 @@ Pour apprécier concrètement ce que **HYSACAM** gagne sur **1 an**, voici la co
 Pour livrer et exploiter ce pilote dans les meilleures conditions, notre collectif sollicite auprès de HYSACAM et des partenaires associés **6 appuis précis** :
 1. **Un Protocole d'Accord Pilote (MoU) & une Lettre de Soutien officielle** de HYSACAM (crédibilisant le déploiement auprès des mairies, des bailleurs AFD/GIZ/FEICOM et du jury EcoSkills Challenge 2027).
 2. **La désignation d'un arrondissement pilote à Yaoundé** (5 à 10 points de collecte accessibles) et d'**un référent opérationnel HYSACAM** pour co-valider les tournées et la baseline M0.
-3. **Le financement ou co-financement du pilote** (`17 à 24,2 M FCFA` en montage partagé HYSACAM / CUY / FEICOM / bailleurs / prix concours) couvrant le travail d'ingénierie, le matériel terrain et l'exploitation An 1.
+3. **Le financement ou co-financement du prototype pilote An 1** (`4 800 000 FCFA` / `7 320 €` en montage partagé HYSACAM / CUY / FEICOM / bailleurs / prix concours) couvrant le forfait d'ingénierie du collectif, le matériel essentiel sur 5 points et l'exploitation An 1.
 4. **La mise à disposition ou le co-recrutement des 20 à 30 agents trieurs pilotes** aux points de collecte sélectionnés.
 5. **Un appui à l'ouverture des accès techniques partenaires** (agrément USSD/SMS auprès de MTN, Orange ou Camtel + comptes marchands MTN MoMo / Orange Money).
 6. **Une mise en relation facilitée avec les industriels et communes partenaires** afin d'accélérer l'adhésion de tout l'écosystème local.

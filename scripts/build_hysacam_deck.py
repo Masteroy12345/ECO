@@ -368,7 +368,7 @@ def main():
     add_chrome(
         s6,
         "COMPARAISON SUR 1 AN : DÉPENSE ANNUELLE vs. BESOIN SYSTÈME vs. BÉNÉFICE",
-        "Un investissement minime (0,16 % des dépenses annuelles) amorti dès la 1ère année par les économies & le recyclage",
+        "Un prototype An 1 à 4,8 M FCFA (0,032 % des dépenses annuelles) amorti en 3 à 6 mois par les économies & le recyclage",
         6,
     )
     # 3 big executive comparison pillars
@@ -378,14 +378,14 @@ def main():
         "0 FCFA de recette directe de recyclage aujourd'hui (centre de coût pur).",
     ], header_color=C_RED, bg_color=C_RED_BG, font_size=8.9)
 
-    add_card(s6, 3.51, 1.04, 2.98, 2.55, "2. BESOIN DE NOTRE SYSTÈME", [
-        "24,2 M FCFA clé en main An 1 (soit seulement 0,16 % de la dépense annuelle).",
-        "Option logicielle légère (hors bacs/EPI) : ~17 M FCFA (0,11 %).",
-        "Coût récurrent dès An 2 : 3,5 à 5 M FCFA/an (0,03 % — détail complet dans le Cahier des Charges).",
+    add_card(s6, 3.51, 1.04, 2.98, 2.55, "2. BESOIN PROTOTYPE AN 1", [
+        "4 800 000 FCFA clé en main à Yaoundé (soit seulement 0,032 % de la dépense annuelle !).",
+        "Calibré pour un démarrage léger (1 arrondissement, 5 points pilotes, faible charge).",
+        "Coût récurrent SaaS/Cloud dès An 2 : 2 à 4 M FCFA/an (~0,02 % — détail dans le Cahier des Charges).",
     ], header_color=C_TEAL, bg_color=C_WHITE, font_size=8.9)
 
     add_card(s6, 6.70, 1.04, 2.98, 2.55, "3. BÉNÉFICE RAPPORTÉ À HYSACAM", [
-        "An 1 (1 seul arrond.) : 25 à 43 M FCFA (15–25 M économies km + 10–18 M recyclage) → SYSTÈME AMORTI AN 1 !",
+        "An 1 (1 seul arrond.) : 25 à 43 M FCFA (15–25 M économies km + 10–18 M recyclage) → AMORTI EN 3–6 MOIS !",
         "An 2 (échelle Yaoundé) : > 570 M FCFA / an (450–750 M économies + 120–200 M recyclage).",
         "An 3 (Yaoundé + Douala) : 500–800 M FCFA/an de recettes recyclage seules.",
     ], header_color=C_PRIMARY, bg_color=C_MINT, font_size=8.9)
@@ -393,8 +393,8 @@ def main():
     # Bottom visual impact bar
     add_framed_image(s6, VIS_IA / "ia_transformation_lineaire_vs_circulaire.jpg", 0.32, 3.74, 3.15, 1.38)
     add_card(s6, 3.65, 3.74, 6.03, 1.38, "CE QU'IL FAUT RETENIR POUR LA DIRECTION GÉNÉRALE", [
-        "Pour 0,16 % de sa dépense annuelle (puis 0,03 % dès l'An 2), HYSACAM sécurise une trésorerie privée récurrente qui absorbe les retards de paiement publics (7,7–13 Mds FCFA) et autofinance ses nouveaux agents trieurs.",
-        "Le détail exhaustif de chaque dépense (système, matériel, travail équipe, cloud) figure dans le Cahier des Charges joint.",
+        "Pour 4,8 M FCFA (0,032 % de la dépense annuelle de Yaoundé), HYSACAM teste sans risque une solution qui génère une trésorerie privée récurrente, absorbe les arriérés publics (7,7–13 Mds FCFA) et autofinance ses agents trieurs.",
+        "Le détail complet de chaque dépense (forfait équipe en bloc unique, matériel, cloud) figure dans le Cahier des Charges joint.",
     ], header_color=C_SECOND, bg_color=C_WHITE, font_size=8.8)
 
     # =========================================================================
