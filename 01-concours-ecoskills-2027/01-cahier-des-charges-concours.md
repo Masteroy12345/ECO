@@ -59,9 +59,12 @@ Ces modules se greffent sur la même infrastructure logicielle et renforcent le 
 
 ---
 
-## 4. Exigences Non-Fonctionnelles & Transparence Réglementaire
+## 4. Exigences Non-Fonctionnelles, Cartographie (CoMaps) & Transparence Réglementaire
 
-1. **Performance & Sobriété :** Application mobile < 15 Mo, consommation < 2 Mo/session, temps de réponse < 2 s en 3G, synchronisation automatique des données (connexion Internet requise pour l'envoi temps réel des alertes ; repli USSD/SMS sans data).
+1. **Cartographie & Navigation GPS — Intégration CoMaps (`https://www.comaps.app/`) :**
+   - Pour la cartographie mobile et la navigation GPS des agents de collecte, camions et citoyens, Éco-Responsable s'appuie sur **CoMaps** (fork communautaire open source d'Organic Maps créé en 2025, sous licence **Apache 2.0**, gratuit, axé confidentialité et **100 % hors ligne** pour les cartes et le guidage GPS).
+   - **Intégration technique :** ouverture directe d'itinéraires et points de collecte via **Deep Links / API URL CoMaps** (ou réutilisation des briques open source Apache 2.0), réduisant à **0 €** les coûts de licence cartographique (pas de facturation Google Maps API) et garantissant la navigation GPS même en zone blanche, tandis que la connexion Internet reste requise pour l'envoi temps réel des alertes citoyennes.
+2. **Performance & Sobriété :** Application mobile < 15 Mo, consommation < 2 Mo/session, temps de réponse < 2 s en 3G, synchronisation automatique des données (connexion Internet requise pour l'envoi temps réel des alertes ; repli USSD/SMS sans data).
 2. **Modularité internationale :** Interface multilingue (FR/EN dès le MVP), multi-devises (FCFA, EUR, USD), connecteurs de paiement activables par pays.
 3. **Conformité données personnelles :** *Privacy-by-Design* compatible **RGPD (UE)** et **loi camerounaise n° 2024/017**.
 4. **Transparence concours Agorize :** Tous les chiffres d'impact présentés en Étape 1 (Idéation) sont explicitement qualifiés d'**objectifs cibles mesurables lors du pilote de 12 mois**, appuyés par des hypothèses vérifiables (voir [`03-supply-chain-reverse-logistics-et-impact.md`](./03-supply-chain-reverse-logistics-et-impact.md)). La démo est présentée honnêtement comme un **prototype démonstrateur (MVP)**.

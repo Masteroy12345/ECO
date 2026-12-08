@@ -39,6 +39,7 @@ Les données économiques et environnementales publiques confirment l'urgence d'
 
 ### 2.2. Exigences Techniques & Transparence Connectivité
 - **Légère, Sobre & Synchronisée :** < 15 Mo installés, < 2 Mo/session, Android 7.0+ (2 Go RAM min), réponse < 2 s en 3G. Une **connexion Internet est requise pour l'envoi temps réel des alertes**, avec mécanisme de **synchronisation résiliente** en cas de micro-coupure et canal **USSD/SMS** pour les téléphones sans Internet.
+- **Cartographie & Navigation GPS Gratuite (CoMaps — Apache 2.0) :** Les applications mobiles intègrent **CoMaps** (`https://www.comaps.app/`, fork communautaire open source d'Organic Maps, axé confidentialité) via **Deep Links / API URL** ou réutilisation de briques Apache 2.0, offrant aux chauffeurs HYSACAM et aux citoyens une **cartographie et un guidage GPS 100 % hors ligne à 0 FCFA de coût de licence** (sans dépendance à Google Maps API).
 - **Bilingue & Conforme :** Français / Anglais natif · FCFA (XAF) · Conformité stricte à la **Loi camerounaise n° 2024/017**.
 
 ---
