@@ -40,10 +40,20 @@
 
 ---
 
-## 3. Comment Appliquer les Retouches en 1 Clic dans ton Fichier Figma
+## 3. Les 10 Interfaces Manquantes Créées Automatiquement (2 par Plateforme)
+
+Le plugin Figma génère désormais en 1 clic les **10 écrans manquants** alignés sur la charte `#114B36` / `#E2B04A` / `#FAF9F5` :
+- **USSD (`320×490`) :** `USSD · 11 Horaires de collecte` · `USSD · 12 Mes éco-crédits`
+- **Mobile Citoyen (`390×844`) :** `Mobile citoyen · 35 Vente directe B2C (Mes lots triés)` · `Mobile citoyen · 36 Navigation GPS CoMaps`
+- **Mobile Agent HYSACAM (`390×844`) :** `Mobile agent · 18 Mes primes & revenus (Trieur)` · `Mobile agent · 19 Navigation Camion CoMaps`
+- **Web Marketplace & BTP (`1440×1024`) :** `Web · 37 Certificat d'impact CO2 & MRV` · `Web · 38 Paiement International (CB / SEPA / Facture B2B)`
+- **Desktop Back-Office (`1440×1024`) :** `Desktop · 24 Portail Mairie « Villes Propres »` · `Desktop · 25 Unité de Valorisation & Revenus (Modèle Camtel)`
+
+---
+
+## 4. Comment Appliquer les Retouches & Créer les 10 Écrans en 1 Clic dans Figma
 
 1. Ouvre ton fichier **ECO** dans **Figma Desktop**.
 2. Menu **Plugins → Development → Import plugin from manifest...**
 3. Sélectionne [`figma-ameliorations/figma-plugin-retouches/manifest.json`](./figma-plugin-retouches/manifest.json).
-4. Lance **« Éco-Responsable — Auto-Retouches UX/UI »** : le plugin corrige automatiquement les débordements de texte (`Bac endommagé`, `Dépôt sauvage`), supprime les mentions brouillon et met à jour les libellés `hors ligne → USSD/synchro` sur tous les écrans FR & EN !
-5. Glisse ensuite simplement les 6 images de `assets/figma-images-ia/` sur les cartes Marketplace & Réemploi BTP.
+4. Clique sur **Bouton 1** (*Appliquer toutes les retouches + 6 photos IA*), puis sur **Bouton 2** (*Créer les 10 interfaces manquantes*) : le plugin génère les 10 écrans complets directement sur ton canvas et zoome dessus !
