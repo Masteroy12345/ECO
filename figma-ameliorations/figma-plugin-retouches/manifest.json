@@ -1,0 +1,8 @@
+{
+  "name": "Éco-Responsable — Auto-Retouches UX/UI",
+  "id": "eco-responsable-auto-retouches-2027",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page"
+}
