@@ -300,9 +300,11 @@
         el.className = `eco-marker ${st.cls}`;
         el.innerHTML = `<span>${st.icon}</span>`;
 
-        // Deep link CoMaps officiel (geo:lat,lon fonctionne directement avec CoMaps Android/iOS)
+        // Bridge CoMaps officiel (schéma natif cm:// + fallback geo: universel)
         const [lng, lat] = pt.coords;
-        const comapsUrl = `geo:${lat.toFixed(6)},${lng.toFixed(6)}?q=${lat.toFixed(6)},${lng.toFixed(6)}(${encodeURIComponent(pt.title)})`;
+        const comapsMapUrl = `cm://map?v=1&ll=${lat.toFixed(6)},${lng.toFixed(6)}&n=${encodeURIComponent(pt.title)}&appname=EcoResponsable`;
+        const comapsRouteUrl = `cm://route?v=1&sll=3.859500,11.501500&saddr=Depart%20HYSACAM&dll=${lat.toFixed(6)},${lng.toFixed(6)}&daddr=${encodeURIComponent(pt.title)}&type=vehicle&appname=EcoResponsable`;
+        const geoFallbackUrl = `geo:${lat.toFixed(6)},${lng.toFixed(6)}?q=${lat.toFixed(6)},${lng.toFixed(6)}(${encodeURIComponent(pt.title)})`;
 
         const popupHtml = `
           <span class="pop-tag" style="background:${st.bg};color:${st.color}">${st.label}</span>
@@ -313,7 +315,8 @@
             <div><strong>Impact MRV :</strong><br>${pt.co2}</div>
           </div>
           <div class="pop-actions">
-            <a class="pop-link" href="${comapsUrl}" onclick="showToast('Ouverture navigation GPS hors ligne CoMaps...')">🧭 Naviguer (CoMaps)</a>
+            <a class="pop-link" href="${comapsRouteUrl}" onclick="launchCoMaps(event, '${comapsRouteUrl}', '${geoFallbackUrl}')">🧭 GPS CoMaps</a>
+            <a class="pop-link" style="background:#0F766E" href="${comapsMapUrl}" onclick="launchCoMaps(event, '${comapsMapUrl}', '${geoFallbackUrl}')">📍 Voir CoMaps</a>
           </div>
         `;
 
@@ -408,9 +411,22 @@
       showToast('Tournée optimisée HYSACAM affichée (-25 % km)');
     }
 
+    function launchCoMaps(ev, comapsUri, geoFallback) {
+      ev.preventDefault();
+      showToast('Lancement CoMaps (cm://) — fallback geo: si non installé...');
+      const start = Date.now();
+      window.location.href = comapsUri;
+      setTimeout(() => {
+        if (Date.now() - start < 1400) {
+          window.location.href = geoFallback;
+        }
+      }, 900);
+    }
+
     function openCoMapsCity() {
-      window.location.href = 'geo:3.8640,11.5080?q=3.8640,11.5080(Pilote%20Eco-Responsable%20Yaounde)';
-      showToast('Lien Deep Link CoMaps lancé (geo:3.8640,11.5080)');
+      const uri = 'cm://route?v=1&sll=3.841500,11.488200&saddr=Biyem-Assi&dll=3.866500,11.519800&daddr=Avenue%20Kennedy&type=vehicle&appname=EcoResponsable';
+      const fb = 'geo:3.8640,11.5080?q=3.8640,11.5080(Pilote%20Eco-Responsable%20Yaounde)';
+      launchCoMaps({ preventDefault: () => {} }, uri, fb);
     }
 
     function toggleReportMode() {
