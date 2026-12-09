@@ -525,10 +525,35 @@
       requestAnimationFrame(animateTrucks);
     }
 
+    async function fetchExactRoute(coordsStr) {
+      const primary = `https://voice.kernelforge.codes/route/v1/driving/${coordsStr}?country=cameroon&overview=full&geometries=geojson&steps=true`;
+      const fallback = `https://router.project-osrm.org/route/v1/driving/${coordsStr}?overview=full&geometries=geojson&steps=true`;
+      let res = await fetch(primary).catch(() => null);
+      if (!res || !res.ok) res = await fetch(fallback);
+      return res.json();
+    }
+
+    async function snapBranchesToRealRoads() {
+      for (const [k, br] of Object.entries(branches)) {
+        try {
+          const coordsStr = br.coords.map(c => `${c[0]},${c[1]}`).join(';');
+          const j = await fetchExactRoute(coordsStr);
+          if (j && j.routes && j.routes[0] && j.routes[0].geometry && j.routes[0].geometry.coordinates.length > 2) {
+            br.coords = j.routes[0].geometry.coordinates;
+            const src = map.getSource('branch-' + k);
+            if (src) {
+              src.setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: br.coords } });
+            }
+          }
+        } catch {}
+      }
+    }
+
     map.on('style.load', () => { addCustomLayers(); });
     map.on('load', () => {
+      snapBranchesToRealRoads();
       animateTrucks();
-      showToast('Réseau 3D Ramifié Yaoundé (3 branches + 3 bennes live) prêt !');
+      showToast('Réseau 3D Ramifié Yaoundé (Routes exactes OSM/CoMaps + 3 bennes live) prêt !');
     });
 
     function refreshPoints() {
@@ -613,21 +638,20 @@
 
     function closeSheet() { document.getElementById('detail-sheet').classList.remove('open'); }
 
-    // Vrai routage routier OpenStreetMap via OSRM public (gratuit, sans clé API)
+    // Vrai routage routier exact via notre serveur souverain Kernel Forge (https://voice.kernelforge.codes)
     async function routeRealStreets() {
       if (!selectedFeature) return;
       const [lng, lat] = selectedFeature.coords;
-      showToast('Calcul du vrai itinéraire routier OpenStreetMap (OSRM)...');
+      showToast('Calcul du vrai itinéraire routier exact (Kernel Forge Maps)...');
       try {
-        const res = await fetch(`https://router.project-osrm.org/route/v1/driving/11.5018,3.8598;${lng},${lat}?overview=full&geometries=geojson`);
-        const json = await res.json();
+        const json = await fetchExactRoute(`11.5018,3.8598;${lng},${lat}`);
         if (json.routes && json.routes[0]) {
           const r = json.routes[0];
           map.getSource('osrm-route').setData({ type: 'Feature', geometry: r.geometry });
-          showToast(`Itinéraire réel tracé : ${(r.distance / 1000).toFixed(1)} km · ${Math.round(r.duration / 60)} min`);
+          showToast(`Itinéraire exact tracé : ${(r.distance / 1000).toFixed(1)} km · ${Math.round(r.duration / 60)} min`);
         }
       } catch {
-        showToast('OSRM indisponible — utilisez CoMaps hors ligne !');
+        showToast('Serveur routage en préparation — utilisez CoMaps hors ligne !');
       }
     }
 
